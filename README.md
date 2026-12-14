@@ -63,9 +63,9 @@ TF tree: `odom → base_link → lidar_link`.
 
 It installs from PyPI in seconds, runs headless on any CPU, is deterministic for a given seed, and is what much of the robot-learning community already uses. That makes it ideal for CI. If you also use Gazebo or Isaac Sim, the ROS interface here (`/cmd_vel`, `/odom`, `/scan`, TF) is the same, so your controllers and tests carry over.
 
-## Pro version (coming soon)
+## Pro version (launching soon)
 
-The full kit adds a manipulator arm with joint trajectory control, multi-robot scenes, Nav2 integration, scenario-based regression suites with reports, domain randomization, Gazebo support, and a team license. [Join the Pro waitlist](https://github.com/Sim2Ship/ros2-sim-starter/issues/new?template=pro-waitlist.yml) for early-bird pricing, or visit [sim2ship.github.io/ros2-sim-starter](https://sim2ship.github.io/ros2-sim-starter/).
+Sim2Ship Pro adds a work-cell arm with joint trajectory control, a warehouse world with path planning, domain randomization, and scenario regression suites that run hundreds of randomized simulations and produce an HTML report ([see a sample](https://sim2ship.github.io/ros2-sim-starter/sample-report/report.html)). Nav2, Gazebo and multi-robot support are next. [Join the Pro waitlist](https://github.com/Sim2Ship/ros2-sim-starter/issues/new?template=pro-waitlist.yml) for early-bird pricing, or visit [sim2ship.github.io/ros2-sim-starter](https://sim2ship.github.io/ros2-sim-starter/).
 
 Built by **Sim2Ship**: simulate it, test it, ship it.
 

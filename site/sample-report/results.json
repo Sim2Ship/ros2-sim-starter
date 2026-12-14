@@ -1,0 +1,5767 @@
+{
+ "summary": [
+  {
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-east-aisle",
+   "runs": 20,
+   "passes": 19,
+   "pass_rate": 0.95,
+   "threshold": 0.9,
+   "passed": true,
+   "metrics": {
+    "time_s": {
+     "mean": 24.015,
+     "p95": 34.35,
+     "min": 18.5,
+     "max": 60.0
+    },
+    "path_m": {
+     "mean": 13.08,
+     "p95": 18.191,
+     "min": 10.41,
+     "max": 32.84
+    },
+    "min_clearance_m": {
+     "mean": 0.323,
+     "p95": 0.38,
+     "min": 0.217,
+     "max": 0.382
+    }
+   }
+  },
+  {
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-far-corner",
+   "runs": 20,
+   "passes": 20,
+   "pass_rate": 1.0,
+   "threshold": 0.9,
+   "passed": true,
+   "metrics": {
+    "time_s": {
+     "mean": 21.825,
+     "p95": 29.585,
+     "min": 20.0,
+     "max": 31.2
+    },
+    "path_m": {
+     "mean": 12.004,
+     "p95": 15.568,
+     "min": 11.1,
+     "max": 16.86
+    },
+    "min_clearance_m": {
+     "mean": 0.338,
+     "p95": 0.376,
+     "min": 0.237,
+     "max": 0.383
+    }
+   }
+  },
+  {
+   "suite": "warehouse-nav",
+   "scenario": "north-aisle-pick",
+   "runs": 20,
+   "passes": 20,
+   "pass_rate": 1.0,
+   "threshold": 0.9,
+   "passed": true,
+   "metrics": {
+    "time_s": {
+     "mean": 15.795,
+     "p95": 22.023,
+     "min": 14.05,
+     "max": 23.4
+    },
+    "path_m": {
+     "mean": 8.395,
+     "p95": 11.007,
+     "min": 7.63,
+     "max": 11.89
+    },
+    "min_clearance_m": {
+     "mean": 0.333,
+     "p95": 0.376,
+     "min": 0.238,
+     "max": 0.382
+    }
+   }
+  },
+  {
+   "suite": "warehouse-nav",
+   "scenario": "inside-aisle-return",
+   "runs": 20,
+   "passes": 19,
+   "pass_rate": 0.95,
+   "threshold": 0.9,
+   "passed": true,
+   "metrics": {
+    "time_s": {
+     "mean": 16.685,
+     "p95": 24.29,
+     "min": 13.4,
+     "max": 45.0
+    },
+    "path_m": {
+     "mean": 8.38,
+     "p95": 13.338,
+     "min": 6.49,
+     "max": 22.22
+    },
+    "min_clearance_m": {
+     "mean": 0.28,
+     "p95": 0.356,
+     "min": 0.229,
+     "max": 0.372
+    }
+   }
+  },
+  {
+   "suite": "warehouse-nav",
+   "scenario": "cross-aisle-transfer",
+   "runs": 20,
+   "passes": 19,
+   "pass_rate": 0.95,
+   "threshold": 0.9,
+   "passed": true,
+   "metrics": {
+    "time_s": {
+     "mean": 23.312,
+     "p95": 30.038,
+     "min": 18.8,
+     "max": 36.45
+    },
+    "path_m": {
+     "mean": 12.613,
+     "p95": 16.534,
+     "min": 10.21,
+     "max": 18.89
+    },
+    "min_clearance_m": {
+     "mean": 0.29,
+     "p95": 0.369,
+     "min": 0.21,
+     "max": 0.373
+    }
+   }
+  },
+  {
+   "suite": "cell-reach",
+   "scenario": "approach-bin-a",
+   "runs": 20,
+   "passes": 20,
+   "pass_rate": 1.0,
+   "threshold": 0.9,
+   "passed": true,
+   "metrics": {
+    "cycle_time_s": {
+     "mean": 2.819,
+     "p95": 2.89,
+     "min": 2.72,
+     "max": 2.89
+    },
+    "max_tracking_error_rad": {
+     "mean": 0.002,
+     "p95": 0.003,
+     "min": 0.001,
+     "max": 0.004
+    },
+    "max_final_error_mm": {
+     "mean": 0.384,
+     "p95": 0.532,
+     "min": 0.2,
+     "max": 0.56
+    }
+   }
+  },
+  {
+   "suite": "cell-reach",
+   "scenario": "bin-a-to-bin-b-transfer",
+   "runs": 20,
+   "passes": 20,
+   "pass_rate": 1.0,
+   "threshold": 0.9,
+   "passed": true,
+   "metrics": {
+    "cycle_time_s": {
+     "mean": 8.35,
+     "p95": 8.479,
+     "min": 8.07,
+     "max": 9.79
+    },
+    "max_tracking_error_rad": {
+     "mean": 0.003,
+     "p95": 0.004,
+     "min": 0.002,
+     "max": 0.004
+    },
+    "max_final_error_mm": {
+     "mean": 0.722,
+     "p95": 1.02,
+     "min": 0.38,
+     "max": 1.02
+    }
+   }
+  },
+  {
+   "suite": "cell-reach",
+   "scenario": "conveyor-pick",
+   "runs": 20,
+   "passes": 20,
+   "pass_rate": 1.0,
+   "threshold": 0.9,
+   "passed": true,
+   "metrics": {
+    "cycle_time_s": {
+     "mean": 3.779,
+     "p95": 4.812,
+     "min": 3.21,
+     "max": 4.85
+    },
+    "max_tracking_error_rad": {
+     "mean": 0.004,
+     "p95": 0.005,
+     "min": 0.001,
+     "max": 0.006
+    },
+    "max_final_error_mm": {
+     "mean": 1.542,
+     "p95": 2.172,
+     "min": 0.88,
+     "max": 2.21
+    }
+   }
+  },
+  {
+   "suite": "cell-reach",
+   "scenario": "fast-cycle",
+   "runs": 20,
+   "passes": 20,
+   "pass_rate": 1.0,
+   "threshold": 0.9,
+   "passed": true,
+   "metrics": {
+    "cycle_time_s": {
+     "mean": 5.627,
+     "p95": 5.691,
+     "min": 5.46,
+     "max": 6.09
+    },
+    "max_tracking_error_rad": {
+     "mean": 0.008,
+     "p95": 0.012,
+     "min": 0.005,
+     "max": 0.013
+    },
+    "max_final_error_mm": {
+     "mean": 1.349,
+     "p95": 1.975,
+     "min": 0.96,
+     "max": 2.06
+    }
+   }
+  }
+ ],
+ "results": [
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.854908723120849,
+    "wheel_friction": 1.8516247941846897,
+    "robot_mass_scale": 1.1133729039639007,
+    "motor_gain_scale": 0.7610283215201202,
+    "lidar_noise_std": 0.021779934025301394,
+    "pallets": [
+     [
+      "pallet_0",
+      -4.652,
+      2.843
+     ],
+     [
+      "pallet_1",
+      1.179,
+      -1.003
+     ],
+     [
+      "pallet_2",
+      0.574,
+      1.876
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 32.0,
+    "path_m": 15.85,
+    "min_clearance_m": 0.317
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-east-aisle",
+   "run": 0,
+   "seed": 253505773,
+   "wall_s": 3.35
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.124612669194848,
+    "wheel_friction": 1.1449058826055176,
+    "robot_mass_scale": 0.9558024937100162,
+    "motor_gain_scale": 0.8061432941280398,
+    "lidar_noise_std": 0.01909891165338412,
+    "pallets": [
+     [
+      "pallet_0",
+      5.579,
+      3.336
+     ],
+     [
+      "pallet_1",
+      0.88,
+      -0.466
+     ],
+     [
+      "pallet_2",
+      5.102,
+      -1.389
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 18.55,
+    "path_m": 10.48,
+    "min_clearance_m": 0.358
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-east-aisle",
+   "run": 1,
+   "seed": 253513692,
+   "wall_s": 2.16
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.1337548489537967,
+    "wheel_friction": 1.9854597491735615,
+    "robot_mass_scale": 1.0221114546764614,
+    "motor_gain_scale": 0.7233842598201368,
+    "lidar_noise_std": 0.01128117749509036,
+    "pallets": [
+     [
+      "pallet_0",
+      -4.518,
+      1.378
+     ],
+     [
+      "pallet_1",
+      0.877,
+      -2.602
+     ],
+     [
+      "pallet_2",
+      -4.313,
+      -2.896
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 18.5,
+    "path_m": 10.41,
+    "min_clearance_m": 0.356
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-east-aisle",
+   "run": 2,
+   "seed": 253521611,
+   "wall_s": 2.09
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.7789588669594921,
+    "wheel_friction": 1.0062967585853677,
+    "robot_mass_scale": 1.038425317968341,
+    "motor_gain_scale": 0.8594605780019411,
+    "lidar_noise_std": 0.013283123340007415,
+    "pallets": [
+     [
+      "pallet_0",
+      -4.48,
+      -1.595
+     ],
+     [
+      "pallet_1",
+      5.482,
+      -1.257
+     ],
+     [
+      "pallet_2",
+      0.97,
+      0.166
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 18.55,
+    "path_m": 10.48,
+    "min_clearance_m": 0.367
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-east-aisle",
+   "run": 3,
+   "seed": 253529530,
+   "wall_s": 2.02
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.9621739809045822,
+    "wheel_friction": 1.6506259070294007,
+    "robot_mass_scale": 0.8187920264437605,
+    "motor_gain_scale": 0.8578822032620745,
+    "lidar_noise_std": 0.007806289076141849,
+    "pallets": [
+     [
+      "pallet_0",
+      -4.055,
+      1.593
+     ],
+     [
+      "pallet_1",
+      -4.008,
+      -2.156
+     ],
+     [
+      "pallet_2",
+      0.768,
+      -1.858
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 18.5,
+    "path_m": 10.43,
+    "min_clearance_m": 0.37
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-east-aisle",
+   "run": 4,
+   "seed": 253537449,
+   "wall_s": 1.36
+  },
+  {
+   "outcome": "fail",
+   "reason": "timeout",
+   "params": {
+    "floor_friction": 1.1225161940449224,
+    "wheel_friction": 1.235934815612151,
+    "robot_mass_scale": 1.2331276385330021,
+    "motor_gain_scale": 0.98856867233696,
+    "lidar_noise_std": 0.02959882710606662,
+    "pallets": [
+     [
+      "pallet_0",
+      0.984,
+      -0.063
+     ],
+     [
+      "pallet_1",
+      5.595,
+      -0.003
+     ],
+     [
+      "pallet_2",
+      -4.621,
+      1.478
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 60.0,
+    "path_m": 32.84,
+    "min_clearance_m": 0.279
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-east-aisle",
+   "run": 5,
+   "seed": 253545368,
+   "wall_s": 7.68
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.7129251395217449,
+    "wheel_friction": 1.832472515839374,
+    "robot_mass_scale": 1.177400127195693,
+    "motor_gain_scale": 0.733508688030589,
+    "lidar_noise_std": 0.01925165198712545,
+    "pallets": [
+     [
+      "pallet_0",
+      1.47,
+      0.129
+     ],
+     [
+      "pallet_1",
+      0.738,
+      -2.165
+     ],
+     [
+      "pallet_2",
+      -4.021,
+      -1.035
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 18.55,
+    "path_m": 10.47,
+    "min_clearance_m": 0.344
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-east-aisle",
+   "run": 6,
+   "seed": 253553287,
+   "wall_s": 1.42
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.0514679114047873,
+    "wheel_friction": 1.6853768770503463,
+    "robot_mass_scale": 0.9682075014986551,
+    "motor_gain_scale": 0.8628845095791595,
+    "lidar_noise_std": 0.022716290318703355,
+    "pallets": [
+     [
+      "pallet_0",
+      -4.37,
+      -1.282
+     ],
+     [
+      "pallet_1",
+      0.66,
+      1.891
+     ],
+     [
+      "pallet_2",
+      4.967,
+      -2.057
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 29.5,
+    "path_m": 15.24,
+    "min_clearance_m": 0.217
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-east-aisle",
+   "run": 7,
+   "seed": 253561206,
+   "wall_s": 3.44
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.6706947672807018,
+    "wheel_friction": 1.0211506933555763,
+    "robot_mass_scale": 1.3502771321360325,
+    "motor_gain_scale": 1.097306538420946,
+    "lidar_noise_std": 0.010656034042961766,
+    "pallets": [
+     [
+      "pallet_0",
+      5.563,
+      3.33
+     ],
+     [
+      "pallet_1",
+      0.701,
+      -2.07
+     ],
+     [
+      "pallet_2",
+      5.11,
+      -0.585
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 18.6,
+    "path_m": 10.49,
+    "min_clearance_m": 0.368
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-east-aisle",
+   "run": 8,
+   "seed": 253569125,
+   "wall_s": 1.66
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.9594607837770865,
+    "wheel_friction": 1.3922844692227616,
+    "robot_mass_scale": 0.9966160396900406,
+    "motor_gain_scale": 0.9913912576640085,
+    "lidar_noise_std": 0.010511880456537198,
+    "pallets": [
+     [
+      "pallet_0",
+      -4.799,
+      -3.108
+     ],
+     [
+      "pallet_1",
+      -4.485,
+      2.467
+     ],
+     [
+      "pallet_2",
+      1.434,
+      -2.484
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 18.6,
+    "path_m": 10.49,
+    "min_clearance_m": 0.382
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-east-aisle",
+   "run": 9,
+   "seed": 253577044,
+   "wall_s": 1.73
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.6599226492755653,
+    "wheel_friction": 1.9748035242535567,
+    "robot_mass_scale": 1.1075495574821215,
+    "motor_gain_scale": 0.8797245508362725,
+    "lidar_noise_std": 0.020685920402456807,
+    "pallets": [
+     [
+      "pallet_0",
+      1.261,
+      2.04
+     ],
+     [
+      "pallet_1",
+      0.915,
+      -2.812
+     ],
+     [
+      "pallet_2",
+      4.963,
+      -1.708
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 33.0,
+    "path_m": 17.42,
+    "min_clearance_m": 0.237
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-east-aisle",
+   "run": 10,
+   "seed": 253584963,
+   "wall_s": 2.98
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.7462294730563102,
+    "wheel_friction": 1.376543393408615,
+    "robot_mass_scale": 1.3339531539766651,
+    "motor_gain_scale": 0.7568082998864494,
+    "lidar_noise_std": 0.0230813882600962,
+    "pallets": [
+     [
+      "pallet_0",
+      -4.759,
+      -1.362
+     ],
+     [
+      "pallet_1",
+      -4.157,
+      -2.857
+     ],
+     [
+      "pallet_2",
+      1.081,
+      2.634
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 18.55,
+    "path_m": 10.48,
+    "min_clearance_m": 0.324
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-east-aisle",
+   "run": 11,
+   "seed": 253592882,
+   "wall_s": 2.05
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.6136246956706941,
+    "wheel_friction": 1.031078024049265,
+    "robot_mass_scale": 0.8426489533788608,
+    "motor_gain_scale": 1.180209004607473,
+    "lidar_noise_std": 0.015759176271809748,
+    "pallets": [
+     [
+      "pallet_0",
+      0.923,
+      -1.055
+     ],
+     [
+      "pallet_1",
+      5.329,
+      0.091
+     ],
+     [
+      "pallet_2",
+      -4.421,
+      2.271
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 18.55,
+    "path_m": 10.48,
+    "min_clearance_m": 0.36
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-east-aisle",
+   "run": 12,
+   "seed": 253600801,
+   "wall_s": 1.55
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.646056303832629,
+    "wheel_friction": 1.7818493565568583,
+    "robot_mass_scale": 1.1672985431793337,
+    "motor_gain_scale": 1.051588650711375,
+    "lidar_noise_std": 0.007032554318086735,
+    "pallets": [
+     [
+      "pallet_0",
+      4.915,
+      -2.101
+     ],
+     [
+      "pallet_1",
+      -4.463,
+      1.607
+     ],
+     [
+      "pallet_2",
+      0.801,
+      -1.809
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 18.5,
+    "path_m": 10.42,
+    "min_clearance_m": 0.38
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-east-aisle",
+   "run": 13,
+   "seed": 253608720,
+   "wall_s": 1.33
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.7511870546539456,
+    "wheel_friction": 1.8776972847686275,
+    "robot_mass_scale": 0.9348357379935,
+    "motor_gain_scale": 1.1054171976517801,
+    "lidar_noise_std": 0.029069067638123072,
+    "pallets": [
+     [
+      "pallet_0",
+      -4.49,
+      -1.828
+     ],
+     [
+      "pallet_1",
+      0.839,
+      -2.214
+     ],
+     [
+      "pallet_2",
+      4.922,
+      -2.962
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 18.55,
+    "path_m": 10.48,
+    "min_clearance_m": 0.325
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-east-aisle",
+   "run": 14,
+   "seed": 253616639,
+   "wall_s": 1.45
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.0910612571753489,
+    "wheel_friction": 1.665629872098104,
+    "robot_mass_scale": 0.9975726598327848,
+    "motor_gain_scale": 0.9936297636046407,
+    "lidar_noise_std": 0.028647981342887582,
+    "pallets": [
+     [
+      "pallet_0",
+      5.319,
+      -3.128
+     ],
+     [
+      "pallet_1",
+      1.096,
+      -3.311
+     ],
+     [
+      "pallet_2",
+      0.851,
+      1.934
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 30.2,
+    "path_m": 15.8,
+    "min_clearance_m": 0.292
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-east-aisle",
+   "run": 15,
+   "seed": 253624558,
+   "wall_s": 3.38
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.1211150265132614,
+    "wheel_friction": 1.8622721345052793,
+    "robot_mass_scale": 0.8721939196693511,
+    "motor_gain_scale": 0.9414714192665106,
+    "lidar_noise_std": 0.01548115312042585,
+    "pallets": [
+     [
+      "pallet_0",
+      -4.075,
+      2.164
+     ],
+     [
+      "pallet_1",
+      -4.777,
+      -2.173
+     ],
+     [
+      "pallet_2",
+      1.083,
+      1.658
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 24.25,
+    "path_m": 12.71,
+    "min_clearance_m": 0.255
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-east-aisle",
+   "run": 16,
+   "seed": 253632477,
+   "wall_s": 1.82
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.6364985294075346,
+    "wheel_friction": 1.5706836710541183,
+    "robot_mass_scale": 1.10667128471317,
+    "motor_gain_scale": 0.7333001607509607,
+    "lidar_noise_std": 0.018391268616440044,
+    "pallets": [
+     [
+      "pallet_0",
+      -4.083,
+      1.589
+     ],
+     [
+      "pallet_1",
+      5.042,
+      -2.737
+     ],
+     [
+      "pallet_2",
+      -4.077,
+      -2.022
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 18.5,
+    "path_m": 10.43,
+    "min_clearance_m": 0.34
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-east-aisle",
+   "run": 17,
+   "seed": 253640396,
+   "wall_s": 1.37
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.7852003921779608,
+    "wheel_friction": 1.4789771238166711,
+    "robot_mass_scale": 0.8507124167084921,
+    "motor_gain_scale": 1.1042109999619183,
+    "lidar_noise_std": 0.027894339033903055,
+    "pallets": [
+     [
+      "pallet_0",
+      5.464,
+      2.741
+     ],
+     [
+      "pallet_1",
+      0.817,
+      -0.605
+     ],
+     [
+      "pallet_2",
+      -4.307,
+      1.296
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 18.55,
+    "path_m": 10.47,
+    "min_clearance_m": 0.358
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-east-aisle",
+   "run": 18,
+   "seed": 253648315,
+   "wall_s": 1.43
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.0162523965096395,
+    "wheel_friction": 1.4517413040496852,
+    "robot_mass_scale": 0.8086092180444503,
+    "motor_gain_scale": 1.0140907102938392,
+    "lidar_noise_std": 0.023615356833369412,
+    "pallets": [
+     [
+      "pallet_0",
+      0.838,
+      -1.15
+     ],
+     [
+      "pallet_1",
+      1.45,
+      -2.359
+     ],
+     [
+      "pallet_2",
+      0.907,
+      1.52
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 30.3,
+    "path_m": 15.72,
+    "min_clearance_m": 0.227
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-east-aisle",
+   "run": 19,
+   "seed": 253656234,
+   "wall_s": 2.43
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.931772792308235,
+    "wheel_friction": 1.7421495724807259,
+    "robot_mass_scale": 1.0028352659086186,
+    "motor_gain_scale": 0.7725463502121221,
+    "lidar_noise_std": 0.00888992401783623,
+    "pallets": [
+     [
+      "pallet_0",
+      1.337,
+      -1.028
+     ],
+     [
+      "pallet_1",
+      1.129,
+      0.78
+     ],
+     [
+      "pallet_2",
+      1.147,
+      3.312
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 20.0,
+    "path_m": 11.1,
+    "min_clearance_m": 0.359
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-far-corner",
+   "run": 0,
+   "seed": 1431909786,
+   "wall_s": 1.43
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.817275475831482,
+    "wheel_friction": 1.751769458355898,
+    "robot_mass_scale": 1.386684301509681,
+    "motor_gain_scale": 1.1664310276791832,
+    "lidar_noise_std": 0.020548062566722487,
+    "pallets": [
+     [
+      "pallet_0",
+      0.829,
+      0.97
+     ],
+     [
+      "pallet_1",
+      1.065,
+      3.004
+     ],
+     [
+      "pallet_2",
+      -4.183,
+      -1.769
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 21.25,
+    "path_m": 11.86,
+    "min_clearance_m": 0.373
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-far-corner",
+   "run": 1,
+   "seed": 1431917705,
+   "wall_s": 1.65
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.8244774358897491,
+    "wheel_friction": 1.0907619288137367,
+    "robot_mass_scale": 1.3465012059994148,
+    "motor_gain_scale": 0.7235206632521176,
+    "lidar_noise_std": 0.02344510346212125,
+    "pallets": [
+     [
+      "pallet_0",
+      5.568,
+      -1.176
+     ],
+     [
+      "pallet_1",
+      1.167,
+      1.892
+     ],
+     [
+      "pallet_2",
+      1.01,
+      -1.984
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 28.4,
+    "path_m": 14.87,
+    "min_clearance_m": 0.263
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-far-corner",
+   "run": 2,
+   "seed": 1431925624,
+   "wall_s": 2.71
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.115542440722594,
+    "wheel_friction": 1.5661164952091244,
+    "robot_mass_scale": 1.1437509284013245,
+    "motor_gain_scale": 1.164499499958899,
+    "lidar_noise_std": 0.021697950644053537,
+    "pallets": [
+     [
+      "pallet_0",
+      5.224,
+      -0.564
+     ],
+     [
+      "pallet_1",
+      0.551,
+      -2.377
+     ],
+     [
+      "pallet_2",
+      -4.198,
+      -3.19
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 21.2,
+    "path_m": 11.83,
+    "min_clearance_m": 0.356
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-far-corner",
+   "run": 3,
+   "seed": 1431933543,
+   "wall_s": 1.77
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.9283298394652368,
+    "wheel_friction": 1.387196724263743,
+    "robot_mass_scale": 1.0231018101175244,
+    "motor_gain_scale": 1.0574700273349373,
+    "lidar_noise_std": 0.0050527731485834875,
+    "pallets": [
+     [
+      "pallet_0",
+      1.263,
+      3.206
+     ],
+     [
+      "pallet_1",
+      -4.334,
+      1.173
+     ],
+     [
+      "pallet_2",
+      1.459,
+      -0.623
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 20.0,
+    "path_m": 11.11,
+    "min_clearance_m": 0.376
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-far-corner",
+   "run": 4,
+   "seed": 1431941462,
+   "wall_s": 1.57
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.7196018069795462,
+    "wheel_friction": 1.067503000428347,
+    "robot_mass_scale": 1.0765320034843495,
+    "motor_gain_scale": 0.8446406910435577,
+    "lidar_noise_std": 0.018326881676377905,
+    "pallets": [
+     [
+      "pallet_0",
+      0.849,
+      -2.881
+     ],
+     [
+      "pallet_1",
+      -4.798,
+      2.046
+     ],
+     [
+      "pallet_2",
+      0.627,
+      0.316
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 21.2,
+    "path_m": 11.79,
+    "min_clearance_m": 0.345
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-far-corner",
+   "run": 5,
+   "seed": 1431949381,
+   "wall_s": 2.56
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.1213676152673986,
+    "wheel_friction": 1.0598507242860804,
+    "robot_mass_scale": 1.333885375288863,
+    "motor_gain_scale": 0.758366452111879,
+    "lidar_noise_std": 0.015068687943343689,
+    "pallets": [
+     [
+      "pallet_0",
+      5.255,
+      -0.166
+     ],
+     [
+      "pallet_1",
+      1.399,
+      2.653
+     ],
+     [
+      "pallet_2",
+      -4.228,
+      -3.023
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 20.05,
+    "path_m": 11.11,
+    "min_clearance_m": 0.358
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-far-corner",
+   "run": 6,
+   "seed": 1431957300,
+   "wall_s": 1.56
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.023937173380574,
+    "wheel_friction": 1.171142581392406,
+    "robot_mass_scale": 1.1710478158564592,
+    "motor_gain_scale": 0.9520621359133038,
+    "lidar_noise_std": 0.011959565757413877,
+    "pallets": [
+     [
+      "pallet_0",
+      1.111,
+      -1.188
+     ],
+     [
+      "pallet_1",
+      4.998,
+      0.343
+     ],
+     [
+      "pallet_2",
+      0.756,
+      1.933
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 29.5,
+    "path_m": 15.5,
+    "min_clearance_m": 0.277
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-far-corner",
+   "run": 7,
+   "seed": 1431965219,
+   "wall_s": 2.78
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.7640098926378025,
+    "wheel_friction": 1.8069323751904225,
+    "robot_mass_scale": 1.3532646116601925,
+    "motor_gain_scale": 0.872820176231513,
+    "lidar_noise_std": 0.017009271436897577,
+    "pallets": [
+     [
+      "pallet_0",
+      5.292,
+      3.312
+     ],
+     [
+      "pallet_1",
+      -4.735,
+      2.453
+     ],
+     [
+      "pallet_2",
+      1.448,
+      3.273
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 20.15,
+    "path_m": 11.15,
+    "min_clearance_m": 0.366
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-far-corner",
+   "run": 8,
+   "seed": 1431973138,
+   "wall_s": 1.63
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.973306836857524,
+    "wheel_friction": 1.4006445404615508,
+    "robot_mass_scale": 1.3090180691452695,
+    "motor_gain_scale": 0.8419304387445365,
+    "lidar_noise_std": 0.019194856722893765,
+    "pallets": [
+     [
+      "pallet_0",
+      -4.665,
+      -2.352
+     ],
+     [
+      "pallet_1",
+      5.209,
+      0.426
+     ],
+     [
+      "pallet_2",
+      5.432,
+      2.263
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 20.05,
+    "path_m": 11.11,
+    "min_clearance_m": 0.333
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-far-corner",
+   "run": 9,
+   "seed": 1431981057,
+   "wall_s": 1.94
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.6222645070576392,
+    "wheel_friction": 1.3183376112058263,
+    "robot_mass_scale": 0.8919587357172188,
+    "motor_gain_scale": 1.0338036716603631,
+    "lidar_noise_std": 0.017605491899591437,
+    "pallets": [
+     [
+      "pallet_0",
+      0.826,
+      -0.076
+     ],
+     [
+      "pallet_1",
+      5.083,
+      2.167
+     ],
+     [
+      "pallet_2",
+      -4.461,
+      -1.979
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 31.2,
+    "path_m": 16.86,
+    "min_clearance_m": 0.237
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-far-corner",
+   "run": 10,
+   "seed": 1431988976,
+   "wall_s": 2.68
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.6695863533784691,
+    "wheel_friction": 1.1565437112219057,
+    "robot_mass_scale": 0.8933682356387814,
+    "motor_gain_scale": 0.7147853979257206,
+    "lidar_noise_std": 0.02078540960665138,
+    "pallets": [
+     [
+      "pallet_0",
+      5.354,
+      -0.296
+     ],
+     [
+      "pallet_1",
+      0.577,
+      1.017
+     ],
+     [
+      "pallet_2",
+      0.811,
+      2.814
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 20.1,
+    "path_m": 11.12,
+    "min_clearance_m": 0.342
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-far-corner",
+   "run": 11,
+   "seed": 1431996895,
+   "wall_s": 1.62
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.9900912845693575,
+    "wheel_friction": 1.2668147350085412,
+    "robot_mass_scale": 0.9602999698042767,
+    "motor_gain_scale": 1.1435628357924896,
+    "lidar_noise_std": 0.006315850665594148,
+    "pallets": [
+     [
+      "pallet_0",
+      5.53,
+      0.394
+     ],
+     [
+      "pallet_1",
+      -4.634,
+      2.322
+     ],
+     [
+      "pallet_2",
+      5.122,
+      -0.797
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 20.0,
+    "path_m": 11.1,
+    "min_clearance_m": 0.368
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-far-corner",
+   "run": 12,
+   "seed": 1432004814,
+   "wall_s": 1.46
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.0065333930411027,
+    "wheel_friction": 1.4170400882290366,
+    "robot_mass_scale": 1.3466883403671237,
+    "motor_gain_scale": 0.9332400503755643,
+    "lidar_noise_std": 0.020134723766570935,
+    "pallets": [
+     [
+      "pallet_0",
+      5.577,
+      0.192
+     ],
+     [
+      "pallet_1",
+      -4.422,
+      3.256
+     ],
+     [
+      "pallet_2",
+      0.682,
+      0.877
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 20.25,
+    "path_m": 11.18,
+    "min_clearance_m": 0.356
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-far-corner",
+   "run": 13,
+   "seed": 1432012733,
+   "wall_s": 1.94
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.1945545109905642,
+    "wheel_friction": 1.4609840923757598,
+    "robot_mass_scale": 1.0308230844194701,
+    "motor_gain_scale": 1.060003831024948,
+    "lidar_noise_std": 0.02244803217490283,
+    "pallets": [
+     [
+      "pallet_0",
+      1.039,
+      2.099
+     ],
+     [
+      "pallet_1",
+      5.206,
+      2.959
+     ],
+     [
+      "pallet_2",
+      -4.283,
+      2.125
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 20.15,
+    "path_m": 11.16,
+    "min_clearance_m": 0.358
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-far-corner",
+   "run": 14,
+   "seed": 1432020652,
+   "wall_s": 1.65
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.9129293497881337,
+    "wheel_friction": 1.316491641139066,
+    "robot_mass_scale": 0.881048117859034,
+    "motor_gain_scale": 0.7063620144403601,
+    "lidar_noise_std": 0.011305643945741326,
+    "pallets": [
+     [
+      "pallet_0",
+      -4.434,
+      2.656
+     ],
+     [
+      "pallet_1",
+      -4.723,
+      -1.568
+     ],
+     [
+      "pallet_2",
+      5.146,
+      0.517
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 20.05,
+    "path_m": 11.1,
+    "min_clearance_m": 0.354
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-far-corner",
+   "run": 15,
+   "seed": 1432028571,
+   "wall_s": 1.66
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.8931637480530725,
+    "wheel_friction": 1.8332560517021692,
+    "robot_mass_scale": 1.2284584523568336,
+    "motor_gain_scale": 0.8950758900946754,
+    "lidar_noise_std": 0.011520778020261786,
+    "pallets": [
+     [
+      "pallet_0",
+      5.394,
+      -0.998
+     ],
+     [
+      "pallet_1",
+      -4.514,
+      1.452
+     ],
+     [
+      "pallet_2",
+      -4.432,
+      3.246
+     ]
+    ],
+    "pallet_redraws": 1
+   },
+   "metrics": {
+    "time_s": 20.05,
+    "path_m": 11.11,
+    "min_clearance_m": 0.344
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-far-corner",
+   "run": 16,
+   "seed": 1432036490,
+   "wall_s": 1.58
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.1760102361948896,
+    "wheel_friction": 1.8929349516775953,
+    "robot_mass_scale": 0.915215845740241,
+    "motor_gain_scale": 0.7505232796163858,
+    "lidar_noise_std": 0.01801708882436011,
+    "pallets": [
+     [
+      "pallet_0",
+      -4.308,
+      2.457
+     ],
+     [
+      "pallet_1",
+      1.338,
+      2.152
+     ],
+     [
+      "pallet_2",
+      -4.119,
+      -0.962
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 21.7,
+    "path_m": 12.1,
+    "min_clearance_m": 0.266
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-far-corner",
+   "run": 17,
+   "seed": 1432044409,
+   "wall_s": 1.84
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.1777061163670854,
+    "wheel_friction": 1.5191953592364817,
+    "robot_mass_scale": 1.263744226734282,
+    "motor_gain_scale": 1.0718241811529783,
+    "lidar_noise_std": 0.00585418146063315,
+    "pallets": [
+     [
+      "pallet_0",
+      5.332,
+      0.201
+     ],
+     [
+      "pallet_1",
+      -4.494,
+      2.542
+     ],
+     [
+      "pallet_2",
+      4.932,
+      2.802
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 20.05,
+    "path_m": 11.12,
+    "min_clearance_m": 0.383
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-far-corner",
+   "run": 18,
+   "seed": 1432052328,
+   "wall_s": 2.15
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.6107484846552853,
+    "wheel_friction": 1.1270706793444223,
+    "robot_mass_scale": 1.3637286706032155,
+    "motor_gain_scale": 1.1538534511217629,
+    "lidar_noise_std": 0.021393929854877595,
+    "pallets": [
+     [
+      "pallet_0",
+      1.279,
+      -0.69
+     ],
+     [
+      "pallet_1",
+      1.086,
+      -3.267
+     ],
+     [
+      "pallet_2",
+      1.09,
+      2.243
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 21.15,
+    "path_m": 11.8,
+    "min_clearance_m": 0.351
+   },
+   "suite": "warehouse-nav",
+   "scenario": "dock-to-far-corner",
+   "run": 19,
+   "seed": 1432060247,
+   "wall_s": 2.04
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.0986488436900212,
+    "wheel_friction": 1.254707768377472,
+    "robot_mass_scale": 1.1408830268079189,
+    "motor_gain_scale": 1.0816601229441893,
+    "lidar_noise_std": 0.02788466578237522,
+    "pallets": [
+     [
+      "pallet_0",
+      -4.697,
+      1.29
+     ],
+     [
+      "pallet_1",
+      5.254,
+      0.411
+     ],
+     [
+      "pallet_2",
+      5.557,
+      2.974
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 15.5,
+    "path_m": 8.6,
+    "min_clearance_m": 0.317
+   },
+   "suite": "warehouse-nav",
+   "scenario": "north-aisle-pick",
+   "run": 0,
+   "seed": 305569313,
+   "wall_s": 1.28
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.9031747741299745,
+    "wheel_friction": 1.6539870071664176,
+    "robot_mass_scale": 1.0290170381940504,
+    "motor_gain_scale": 0.7296084945680095,
+    "lidar_noise_std": 0.026985396856521866,
+    "pallets": [
+     [
+      "pallet_0",
+      5.365,
+      -0.964
+     ],
+     [
+      "pallet_1",
+      0.623,
+      -2.884
+     ],
+     [
+      "pallet_2",
+      1.478,
+      1.497
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 23.4,
+    "path_m": 11.89,
+    "min_clearance_m": 0.238
+   },
+   "suite": "warehouse-nav",
+   "scenario": "north-aisle-pick",
+   "run": 1,
+   "seed": 305577232,
+   "wall_s": 1.76
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.0783858958398234,
+    "wheel_friction": 1.385163523078012,
+    "robot_mass_scale": 1.3176652186633653,
+    "motor_gain_scale": 0.8779873460075942,
+    "lidar_noise_std": 0.019437571410888886,
+    "pallets": [
+     [
+      "pallet_0",
+      5.023,
+      -0.014
+     ],
+     [
+      "pallet_1",
+      -4.527,
+      -2.084
+     ],
+     [
+      "pallet_2",
+      1.017,
+      -1.285
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 14.1,
+    "path_m": 7.67,
+    "min_clearance_m": 0.342
+   },
+   "suite": "warehouse-nav",
+   "scenario": "north-aisle-pick",
+   "run": 2,
+   "seed": 305585151,
+   "wall_s": 1.06
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.1255683199256774,
+    "wheel_friction": 1.1663065390444447,
+    "robot_mass_scale": 0.815685753574502,
+    "motor_gain_scale": 1.042078383704259,
+    "lidar_noise_std": 0.02350311525088782,
+    "pallets": [
+     [
+      "pallet_0",
+      1.385,
+      -2.892
+     ],
+     [
+      "pallet_1",
+      -4.042,
+      1.904
+     ],
+     [
+      "pallet_2",
+      -4.557,
+      -2.442
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 15.25,
+    "path_m": 8.31,
+    "min_clearance_m": 0.321
+   },
+   "suite": "warehouse-nav",
+   "scenario": "north-aisle-pick",
+   "run": 3,
+   "seed": 305593070,
+   "wall_s": 1.61
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.9301249607673872,
+    "wheel_friction": 1.0000993275085033,
+    "robot_mass_scale": 1.369576184124137,
+    "motor_gain_scale": 0.7344053792636389,
+    "lidar_noise_std": 0.01846223972954688,
+    "pallets": [
+     [
+      "pallet_0",
+      5.235,
+      3.012
+     ],
+     [
+      "pallet_1",
+      4.923,
+      -1.044
+     ],
+     [
+      "pallet_2",
+      1.135,
+      1.948
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 21.95,
+    "path_m": 10.96,
+    "min_clearance_m": 0.291
+   },
+   "suite": "warehouse-nav",
+   "scenario": "north-aisle-pick",
+   "run": 4,
+   "seed": 305600989,
+   "wall_s": 1.67
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.1686522468574032,
+    "wheel_friction": 1.1460945000573417,
+    "robot_mass_scale": 0.9056478775939648,
+    "motor_gain_scale": 1.0677255857883878,
+    "lidar_noise_std": 0.026172336714051076,
+    "pallets": [
+     [
+      "pallet_0",
+      5.439,
+      -3.094
+     ],
+     [
+      "pallet_1",
+      4.964,
+      -0.582
+     ],
+     [
+      "pallet_2",
+      5.27,
+      3.045
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 14.15,
+    "path_m": 7.68,
+    "min_clearance_m": 0.323
+   },
+   "suite": "warehouse-nav",
+   "scenario": "north-aisle-pick",
+   "run": 5,
+   "seed": 305608908,
+   "wall_s": 1.08
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.071457411743033,
+    "wheel_friction": 1.8321833485587848,
+    "robot_mass_scale": 0.8684102657599813,
+    "motor_gain_scale": 1.1814391265394475,
+    "lidar_noise_std": 0.019278026150913327,
+    "pallets": [
+     [
+      "pallet_0",
+      5.407,
+      -3.28
+     ],
+     [
+      "pallet_1",
+      1.01,
+      -0.128
+     ],
+     [
+      "pallet_2",
+      5.087,
+      1.176
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 14.15,
+    "path_m": 7.68,
+    "min_clearance_m": 0.355
+   },
+   "suite": "warehouse-nav",
+   "scenario": "north-aisle-pick",
+   "run": 6,
+   "seed": 305616827,
+   "wall_s": 1.05
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.7810185495806363,
+    "wheel_friction": 1.7550609994924282,
+    "robot_mass_scale": 1.392798989959204,
+    "motor_gain_scale": 1.0050818125171948,
+    "lidar_noise_std": 0.017793033561004472,
+    "pallets": [
+     [
+      "pallet_0",
+      -4.124,
+      1.718
+     ],
+     [
+      "pallet_1",
+      0.841,
+      0.51
+     ],
+     [
+      "pallet_2",
+      5.598,
+      2.531
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 15.25,
+    "path_m": 8.29,
+    "min_clearance_m": 0.334
+   },
+   "suite": "warehouse-nav",
+   "scenario": "north-aisle-pick",
+   "run": 7,
+   "seed": 305624746,
+   "wall_s": 1.8
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.918577353238103,
+    "wheel_friction": 1.7065173380970402,
+    "robot_mass_scale": 0.8830708290803821,
+    "motor_gain_scale": 0.7723332387278741,
+    "lidar_noise_std": 0.011018298910786265,
+    "pallets": [
+     [
+      "pallet_0",
+      1.176,
+      -3.31
+     ],
+     [
+      "pallet_1",
+      5.313,
+      -2.625
+     ],
+     [
+      "pallet_2",
+      1.187,
+      0.758
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 14.15,
+    "path_m": 7.65,
+    "min_clearance_m": 0.366
+   },
+   "suite": "warehouse-nav",
+   "scenario": "north-aisle-pick",
+   "run": 8,
+   "seed": 305632665,
+   "wall_s": 1.01
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.7075213320772052,
+    "wheel_friction": 1.0960714908792992,
+    "robot_mass_scale": 1.2133657697673859,
+    "motor_gain_scale": 0.7515997531772434,
+    "lidar_noise_std": 0.020267648658604302,
+    "pallets": [
+     [
+      "pallet_0",
+      4.965,
+      1.178
+     ],
+     [
+      "pallet_1",
+      0.724,
+      1.686
+     ],
+     [
+      "pallet_2",
+      -4.527,
+      -2.041
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 20.45,
+    "path_m": 10.14,
+    "min_clearance_m": 0.272
+   },
+   "suite": "warehouse-nav",
+   "scenario": "north-aisle-pick",
+   "run": 9,
+   "seed": 305640584,
+   "wall_s": 1.63
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.9472768059205265,
+    "wheel_friction": 1.4078430844723846,
+    "robot_mass_scale": 1.0760812078357334,
+    "motor_gain_scale": 0.8908605575015682,
+    "lidar_noise_std": 0.008429675666729544,
+    "pallets": [
+     [
+      "pallet_0",
+      -4.473,
+      -2.625
+     ],
+     [
+      "pallet_1",
+      5.505,
+      0.537
+     ],
+     [
+      "pallet_2",
+      5.474,
+      -2.952
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 14.15,
+    "path_m": 7.67,
+    "min_clearance_m": 0.376
+   },
+   "suite": "warehouse-nav",
+   "scenario": "north-aisle-pick",
+   "run": 10,
+   "seed": 305648503,
+   "wall_s": 1.24
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.1339101587537708,
+    "wheel_friction": 1.8856958424705281,
+    "robot_mass_scale": 1.2696003286225146,
+    "motor_gain_scale": 0.8338227165483274,
+    "lidar_noise_std": 0.02038251033529278,
+    "pallets": [
+     [
+      "pallet_0",
+      5.483,
+      -2.238
+     ],
+     [
+      "pallet_1",
+      0.825,
+      -2.308
+     ],
+     [
+      "pallet_2",
+      5.393,
+      0.049
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 14.15,
+    "path_m": 7.68,
+    "min_clearance_m": 0.355
+   },
+   "suite": "warehouse-nav",
+   "scenario": "north-aisle-pick",
+   "run": 11,
+   "seed": 305656422,
+   "wall_s": 1.08
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.9606149377754949,
+    "wheel_friction": 1.0889460194370926,
+    "robot_mass_scale": 1.2602796105940341,
+    "motor_gain_scale": 1.0384605042169943,
+    "lidar_noise_std": 0.019812067345324362,
+    "pallets": [
+     [
+      "pallet_0",
+      -4.015,
+      2.797
+     ],
+     [
+      "pallet_1",
+      1.137,
+      -1.052
+     ],
+     [
+      "pallet_2",
+      0.645,
+      -3.349
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 14.2,
+    "path_m": 7.68,
+    "min_clearance_m": 0.349
+   },
+   "suite": "warehouse-nav",
+   "scenario": "north-aisle-pick",
+   "run": 12,
+   "seed": 305664341,
+   "wall_s": 1.35
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.008220043278931,
+    "wheel_friction": 1.5426584224158562,
+    "robot_mass_scale": 0.9145261255491665,
+    "motor_gain_scale": 0.7605697614102831,
+    "lidar_noise_std": 0.017777269995804063,
+    "pallets": [
+     [
+      "pallet_0",
+      1.431,
+      0.455
+     ],
+     [
+      "pallet_1",
+      1.146,
+      -0.578
+     ],
+     [
+      "pallet_2",
+      5.222,
+      -0.09
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 14.15,
+    "path_m": 7.67,
+    "min_clearance_m": 0.362
+   },
+   "suite": "warehouse-nav",
+   "scenario": "north-aisle-pick",
+   "run": 13,
+   "seed": 305672260,
+   "wall_s": 1.5
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.8538528241167627,
+    "wheel_friction": 1.183564377351988,
+    "robot_mass_scale": 1.2121579235936348,
+    "motor_gain_scale": 0.8203828924335113,
+    "lidar_noise_std": 0.009306633899930476,
+    "pallets": [
+     [
+      "pallet_0",
+      0.665,
+      1.363
+     ],
+     [
+      "pallet_1",
+      -4.18,
+      -0.989
+     ],
+     [
+      "pallet_2",
+      5.587,
+      2.527
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 20.25,
+    "path_m": 10.02,
+    "min_clearance_m": 0.323
+   },
+   "suite": "warehouse-nav",
+   "scenario": "north-aisle-pick",
+   "run": 14,
+   "seed": 305680179,
+   "wall_s": 1.45
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.9740667414056918,
+    "wheel_friction": 1.3443167041669268,
+    "robot_mass_scale": 0.8205266861031385,
+    "motor_gain_scale": 0.9216863547416498,
+    "lidar_noise_std": 0.010771751375421133,
+    "pallets": [
+     [
+      "pallet_0",
+      5.267,
+      2.285
+     ],
+     [
+      "pallet_1",
+      1.451,
+      1.278
+     ],
+     [
+      "pallet_2",
+      5.476,
+      -0.839
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 14.15,
+    "path_m": 7.67,
+    "min_clearance_m": 0.361
+   },
+   "suite": "warehouse-nav",
+   "scenario": "north-aisle-pick",
+   "run": 15,
+   "seed": 305688098,
+   "wall_s": 1.17
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.6936478356478204,
+    "wheel_friction": 1.511970290459813,
+    "robot_mass_scale": 0.8215162341129465,
+    "motor_gain_scale": 0.934294126184904,
+    "lidar_noise_std": 0.006242418627956132,
+    "pallets": [
+     [
+      "pallet_0",
+      5.301,
+      -2.661
+     ],
+     [
+      "pallet_1",
+      -4.116,
+      -1.442
+     ],
+     [
+      "pallet_2",
+      0.66,
+      -1.319
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 14.05,
+    "path_m": 7.63,
+    "min_clearance_m": 0.382
+   },
+   "suite": "warehouse-nav",
+   "scenario": "north-aisle-pick",
+   "run": 16,
+   "seed": 305696017,
+   "wall_s": 1.36
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.702694594574156,
+    "wheel_friction": 1.6911299209788995,
+    "robot_mass_scale": 1.2800066064240807,
+    "motor_gain_scale": 0.7777599582767132,
+    "lidar_noise_std": 0.02162841404696386,
+    "pallets": [
+     [
+      "pallet_0",
+      5.248,
+      0.904
+     ],
+     [
+      "pallet_1",
+      4.961,
+      -3.044
+     ],
+     [
+      "pallet_2",
+      -4.266,
+      3.379
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 14.1,
+    "path_m": 7.67,
+    "min_clearance_m": 0.34
+   },
+   "suite": "warehouse-nav",
+   "scenario": "north-aisle-pick",
+   "run": 17,
+   "seed": 305703936,
+   "wall_s": 2.41
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.9221290185214768,
+    "wheel_friction": 1.9769828814930923,
+    "robot_mass_scale": 0.9974255075099242,
+    "motor_gain_scale": 1.0053166918326435,
+    "lidar_noise_std": 0.02999518215979344,
+    "pallets": [
+     [
+      "pallet_0",
+      5.105,
+      -2.364
+     ],
+     [
+      "pallet_1",
+      0.516,
+      -3.188
+     ],
+     [
+      "pallet_2",
+      -4.042,
+      3.104
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 14.2,
+    "path_m": 7.68,
+    "min_clearance_m": 0.304
+   },
+   "suite": "warehouse-nav",
+   "scenario": "north-aisle-pick",
+   "run": 18,
+   "seed": 305711855,
+   "wall_s": 1.47
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.6158248072003443,
+    "wheel_friction": 1.8572921842602705,
+    "robot_mass_scale": 1.052612837830491,
+    "motor_gain_scale": 0.905150725615037,
+    "lidar_noise_std": 0.025968366246421713,
+    "pallets": [
+     [
+      "pallet_0",
+      0.69,
+      -0.408
+     ],
+     [
+      "pallet_1",
+      5.439,
+      -1.142
+     ],
+     [
+      "pallet_2",
+      4.96,
+      1.312
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 14.15,
+    "path_m": 7.67,
+    "min_clearance_m": 0.342
+   },
+   "suite": "warehouse-nav",
+   "scenario": "north-aisle-pick",
+   "run": 19,
+   "seed": 305719774,
+   "wall_s": 1.58
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.1344202941913708,
+    "wheel_friction": 1.201231553539381,
+    "robot_mass_scale": 1.0263795123138124,
+    "motor_gain_scale": 0.9025380246803825,
+    "lidar_noise_std": 0.010441612160514086,
+    "pallets": [
+     [
+      "pallet_0",
+      5.425,
+      -2.202
+     ],
+     [
+      "pallet_1",
+      1.179,
+      -1.467
+     ],
+     [
+      "pallet_2",
+      4.951,
+      -0.604
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 13.55,
+    "path_m": 6.51,
+    "min_clearance_m": 0.27
+   },
+   "suite": "warehouse-nav",
+   "scenario": "inside-aisle-return",
+   "run": 0,
+   "seed": 1313963186,
+   "wall_s": 1.12
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.8187794769938089,
+    "wheel_friction": 1.7473224903666411,
+    "robot_mass_scale": 1.021067453890135,
+    "motor_gain_scale": 0.9255642794808208,
+    "lidar_noise_std": 0.025894068044571304,
+    "pallets": [
+     [
+      "pallet_0",
+      -4.365,
+      -1.6
+     ],
+     [
+      "pallet_1",
+      5.564,
+      -3.337
+     ],
+     [
+      "pallet_2",
+      5.318,
+      2.789
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 20.8,
+    "path_m": 11.51,
+    "min_clearance_m": 0.339
+   },
+   "suite": "warehouse-nav",
+   "scenario": "inside-aisle-return",
+   "run": 1,
+   "seed": 1313971105,
+   "wall_s": 3.01
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.6387462765362071,
+    "wheel_friction": 1.6855754300432957,
+    "robot_mass_scale": 1.3203449201215591,
+    "motor_gain_scale": 0.7472896393515085,
+    "lidar_noise_std": 0.024430447461332678,
+    "pallets": [
+     [
+      "pallet_0",
+      5.242,
+      -3.149
+     ],
+     [
+      "pallet_1",
+      -4.034,
+      1.68
+     ],
+     [
+      "pallet_2",
+      -4.371,
+      -0.552
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 15.05,
+    "path_m": 7.5,
+    "min_clearance_m": 0.247
+   },
+   "suite": "warehouse-nav",
+   "scenario": "inside-aisle-return",
+   "run": 2,
+   "seed": 1313979024,
+   "wall_s": 1.63
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.9818846742122354,
+    "wheel_friction": 1.0461043325117034,
+    "robot_mass_scale": 0.9102620685361782,
+    "motor_gain_scale": 1.1838303292678198,
+    "lidar_noise_std": 0.012977561479472245,
+    "pallets": [
+     [
+      "pallet_0",
+      -4.469,
+      2.031
+     ],
+     [
+      "pallet_1",
+      -4.088,
+      -1.154
+     ],
+     [
+      "pallet_2",
+      -4.425,
+      0.535
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 23.2,
+    "path_m": 12.87,
+    "min_clearance_m": 0.355
+   },
+   "suite": "warehouse-nav",
+   "scenario": "inside-aisle-return",
+   "run": 3,
+   "seed": 1313986943,
+   "wall_s": 2.8
+  },
+  {
+   "outcome": "fail",
+   "reason": "timeout",
+   "params": {
+    "floor_friction": 1.000098017118491,
+    "wheel_friction": 1.097365108619666,
+    "robot_mass_scale": 1.0183080319519635,
+    "motor_gain_scale": 1.1504638838670915,
+    "lidar_noise_std": 0.023087389966279886,
+    "pallets": [
+     [
+      "pallet_0",
+      1.147,
+      2.189
+     ],
+     [
+      "pallet_1",
+      5.132,
+      -2.714
+     ],
+     [
+      "pallet_2",
+      -4.686,
+      1.446
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 45.0,
+    "path_m": 22.22,
+    "min_clearance_m": 0.255
+   },
+   "suite": "warehouse-nav",
+   "scenario": "inside-aisle-return",
+   "run": 4,
+   "seed": 1313994862,
+   "wall_s": 4.73
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.9468085535675788,
+    "wheel_friction": 1.0768987832538146,
+    "robot_mass_scale": 0.8581031489121643,
+    "motor_gain_scale": 1.0049682158820579,
+    "lidar_noise_std": 0.023593518874527313,
+    "pallets": [
+     [
+      "pallet_0",
+      1.09,
+      0.592
+     ],
+     [
+      "pallet_1",
+      -4.228,
+      1.302
+     ],
+     [
+      "pallet_2",
+      5.532,
+      -2.458
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 13.7,
+    "path_m": 6.65,
+    "min_clearance_m": 0.229
+   },
+   "suite": "warehouse-nav",
+   "scenario": "inside-aisle-return",
+   "run": 5,
+   "seed": 1314002781,
+   "wall_s": 1.16
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.9870301895399087,
+    "wheel_friction": 1.7939031050286274,
+    "robot_mass_scale": 1.3667770928585437,
+    "motor_gain_scale": 0.7883371546645621,
+    "lidar_noise_std": 0.006548714358262621,
+    "pallets": [
+     [
+      "pallet_0",
+      -4.508,
+      -1.963
+     ],
+     [
+      "pallet_1",
+      5.239,
+      -0.939
+     ],
+     [
+      "pallet_2",
+      1.122,
+      -3.251
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 20.75,
+    "path_m": 11.45,
+    "min_clearance_m": 0.372
+   },
+   "suite": "warehouse-nav",
+   "scenario": "inside-aisle-return",
+   "run": 6,
+   "seed": 1314010700,
+   "wall_s": 1.69
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.9098875557106759,
+    "wheel_friction": 1.4386100476028434,
+    "robot_mass_scale": 0.8478373691814169,
+    "motor_gain_scale": 0.7602068360136863,
+    "lidar_noise_std": 0.019013980292495094,
+    "pallets": [
+     [
+      "pallet_0",
+      5.546,
+      -2.772
+     ],
+     [
+      "pallet_1",
+      4.956,
+      3.067
+     ],
+     [
+      "pallet_2",
+      1.34,
+      0.029
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 13.45,
+    "path_m": 6.49,
+    "min_clearance_m": 0.259
+   },
+   "suite": "warehouse-nav",
+   "scenario": "inside-aisle-return",
+   "run": 7,
+   "seed": 1314018619,
+   "wall_s": 0.93
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.9198946036095494,
+    "wheel_friction": 1.9812741531243687,
+    "robot_mass_scale": 1.1551386682461575,
+    "motor_gain_scale": 0.9809198797449648,
+    "lidar_noise_std": 0.010727415209385714,
+    "pallets": [
+     [
+      "pallet_0",
+      1.045,
+      1.7
+     ],
+     [
+      "pallet_1",
+      4.955,
+      3.008
+     ],
+     [
+      "pallet_2",
+      0.573,
+      -3.188
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 13.45,
+    "path_m": 6.5,
+    "min_clearance_m": 0.256
+   },
+   "suite": "warehouse-nav",
+   "scenario": "inside-aisle-return",
+   "run": 8,
+   "seed": 1314026538,
+   "wall_s": 1.43
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.940452109114416,
+    "wheel_friction": 1.9622630725895878,
+    "robot_mass_scale": 1.2045316026361033,
+    "motor_gain_scale": 1.1073543274333013,
+    "lidar_noise_std": 0.005464235679901342,
+    "pallets": [
+     [
+      "pallet_0",
+      5.154,
+      0.552
+     ],
+     [
+      "pallet_1",
+      1.402,
+      -1.696
+     ],
+     [
+      "pallet_2",
+      1.347,
+      3.206
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 13.45,
+    "path_m": 6.5,
+    "min_clearance_m": 0.273
+   },
+   "suite": "warehouse-nav",
+   "scenario": "inside-aisle-return",
+   "run": 9,
+   "seed": 1314034457,
+   "wall_s": 0.94
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.9257490008646314,
+    "wheel_friction": 1.2463832979761977,
+    "robot_mass_scale": 1.3991994439579636,
+    "motor_gain_scale": 1.1746053401790477,
+    "lidar_noise_std": 0.008904585554021413,
+    "pallets": [
+     [
+      "pallet_0",
+      1.349,
+      -2.021
+     ],
+     [
+      "pallet_1",
+      5.196,
+      1.565
+     ],
+     [
+      "pallet_2",
+      5.424,
+      3.392
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 13.5,
+    "path_m": 6.51,
+    "min_clearance_m": 0.267
+   },
+   "suite": "warehouse-nav",
+   "scenario": "inside-aisle-return",
+   "run": 10,
+   "seed": 1314042376,
+   "wall_s": 1.34
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.068876885697579,
+    "wheel_friction": 1.7436621462528272,
+    "robot_mass_scale": 1.1097491981540861,
+    "motor_gain_scale": 0.9100628710720623,
+    "lidar_noise_std": 0.006858335456133264,
+    "pallets": [
+     [
+      "pallet_0",
+      1.18,
+      -1.639
+     ],
+     [
+      "pallet_1",
+      -4.242,
+      1.272
+     ],
+     [
+      "pallet_2",
+      5.552,
+      2.289
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 13.6,
+    "path_m": 6.64,
+    "min_clearance_m": 0.273
+   },
+   "suite": "warehouse-nav",
+   "scenario": "inside-aisle-return",
+   "run": 11,
+   "seed": 1314050295,
+   "wall_s": 1.04
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.1164788811000501,
+    "wheel_friction": 1.8730450294035963,
+    "robot_mass_scale": 0.8491557414271351,
+    "motor_gain_scale": 0.7001396260823327,
+    "lidar_noise_std": 0.014694838470910594,
+    "pallets": [
+     [
+      "pallet_0",
+      0.501,
+      -2.607
+     ],
+     [
+      "pallet_1",
+      -4.483,
+      -0.894
+     ],
+     [
+      "pallet_2",
+      5.332,
+      0.001
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 15.7,
+    "path_m": 7.88,
+    "min_clearance_m": 0.305
+   },
+   "suite": "warehouse-nav",
+   "scenario": "inside-aisle-return",
+   "run": 12,
+   "seed": 1314058214,
+   "wall_s": 1.29
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.6054122247061436,
+    "wheel_friction": 1.541044783366301,
+    "robot_mass_scale": 1.2356600681535461,
+    "motor_gain_scale": 0.7987961957856762,
+    "lidar_noise_std": 0.005180140915229771,
+    "pallets": [
+     [
+      "pallet_0",
+      0.582,
+      -0.142
+     ],
+     [
+      "pallet_1",
+      5.486,
+      -2.329
+     ],
+     [
+      "pallet_2",
+      5.458,
+      1.501
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 13.45,
+    "path_m": 6.49,
+    "min_clearance_m": 0.282
+   },
+   "suite": "warehouse-nav",
+   "scenario": "inside-aisle-return",
+   "run": 13,
+   "seed": 1314066133,
+   "wall_s": 1.03
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.0495613948075853,
+    "wheel_friction": 1.91544809788586,
+    "robot_mass_scale": 0.8301075623074294,
+    "motor_gain_scale": 0.9180262307110437,
+    "lidar_noise_std": 0.006090826765215635,
+    "pallets": [
+     [
+      "pallet_0",
+      -4.414,
+      0.215
+     ],
+     [
+      "pallet_1",
+      5.466,
+      -2.269
+     ],
+     [
+      "pallet_2",
+      5.226,
+      0.32
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 14.15,
+    "path_m": 7.0,
+    "min_clearance_m": 0.279
+   },
+   "suite": "warehouse-nav",
+   "scenario": "inside-aisle-return",
+   "run": 14,
+   "seed": 1314074052,
+   "wall_s": 1.03
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.6670364986453912,
+    "wheel_friction": 1.6640437189454067,
+    "robot_mass_scale": 1.2094378141355684,
+    "motor_gain_scale": 1.1694236698481477,
+    "lidar_noise_std": 0.005115695815981873,
+    "pallets": [
+     [
+      "pallet_0",
+      5.593,
+      0.341
+     ],
+     [
+      "pallet_1",
+      0.524,
+      -1.474
+     ],
+     [
+      "pallet_2",
+      0.983,
+      1.176
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 13.4,
+    "path_m": 6.49,
+    "min_clearance_m": 0.268
+   },
+   "suite": "warehouse-nav",
+   "scenario": "inside-aisle-return",
+   "run": 15,
+   "seed": 1314081971,
+   "wall_s": 1.38
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.9212088132630274,
+    "wheel_friction": 1.180054060465915,
+    "robot_mass_scale": 0.8290528447936142,
+    "motor_gain_scale": 0.7377162501604304,
+    "lidar_noise_std": 0.023107053884664355,
+    "pallets": [
+     [
+      "pallet_0",
+      -4.036,
+      1.636
+     ],
+     [
+      "pallet_1",
+      5.207,
+      2.077
+     ],
+     [
+      "pallet_2",
+      -4.69,
+      -0.217
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 15.1,
+    "path_m": 7.52,
+    "min_clearance_m": 0.25
+   },
+   "suite": "warehouse-nav",
+   "scenario": "inside-aisle-return",
+   "run": 16,
+   "seed": 1314089890,
+   "wall_s": 1.23
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.8068914956798984,
+    "wheel_friction": 1.7235569197726197,
+    "robot_mass_scale": 1.0821074740119518,
+    "motor_gain_scale": 1.1410824834473223,
+    "lidar_noise_std": 0.01325331700184652,
+    "pallets": [
+     [
+      "pallet_0",
+      -4.261,
+      -2.495
+     ],
+     [
+      "pallet_1",
+      1.499,
+      -2.773
+     ],
+     [
+      "pallet_2",
+      5.234,
+      -3.11
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 13.45,
+    "path_m": 6.51,
+    "min_clearance_m": 0.238
+   },
+   "suite": "warehouse-nav",
+   "scenario": "inside-aisle-return",
+   "run": 17,
+   "seed": 1314097809,
+   "wall_s": 1.36
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.8044039718945964,
+    "wheel_friction": 1.1855323913530587,
+    "robot_mass_scale": 0.8963281162438507,
+    "motor_gain_scale": 1.1281092479556203,
+    "lidar_noise_std": 0.007448177305525603,
+    "pallets": [
+     [
+      "pallet_0",
+      -4.146,
+      -0.053
+     ],
+     [
+      "pallet_1",
+      -4.305,
+      1.487
+     ],
+     [
+      "pallet_2",
+      0.996,
+      1.897
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 14.0,
+    "path_m": 6.91,
+    "min_clearance_m": 0.284
+   },
+   "suite": "warehouse-nav",
+   "scenario": "inside-aisle-return",
+   "run": 18,
+   "seed": 1314105728,
+   "wall_s": 1.22
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.8896338489802589,
+    "wheel_friction": 1.4443909678362425,
+    "robot_mass_scale": 0.8666237812601078,
+    "motor_gain_scale": 1.1703129426228853,
+    "lidar_noise_std": 0.008449129414084414,
+    "pallets": [
+     [
+      "pallet_0",
+      0.873,
+      1.247
+     ],
+     [
+      "pallet_1",
+      -4.053,
+      -0.912
+     ],
+     [
+      "pallet_2",
+      0.75,
+      -1.495
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 14.95,
+    "path_m": 7.45,
+    "min_clearance_m": 0.309
+   },
+   "suite": "warehouse-nav",
+   "scenario": "inside-aisle-return",
+   "run": 19,
+   "seed": 1314113647,
+   "wall_s": 1.63
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.8356396397931302,
+    "wheel_friction": 1.2707489666900698,
+    "robot_mass_scale": 1.0510795012067315,
+    "motor_gain_scale": 0.72447170050984,
+    "lidar_noise_std": 0.02436237367877865,
+    "pallets": [
+     [
+      "pallet_0",
+      0.956,
+      -1.605
+     ],
+     [
+      "pallet_1",
+      1.122,
+      -0.241
+     ],
+     [
+      "pallet_2",
+      5.099,
+      -1.615
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 26.3,
+    "path_m": 14.83,
+    "min_clearance_m": 0.314
+   },
+   "suite": "warehouse-nav",
+   "scenario": "cross-aisle-transfer",
+   "run": 0,
+   "seed": 1867170448,
+   "wall_s": 2.11
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.887727218321055,
+    "wheel_friction": 1.5566731535349492,
+    "robot_mass_scale": 1.1093080385961693,
+    "motor_gain_scale": 1.0892155971158042,
+    "lidar_noise_std": 0.025089406602585226,
+    "pallets": [
+     [
+      "pallet_0",
+      1.094,
+      -1.367
+     ],
+     [
+      "pallet_1",
+      -4.241,
+      1.085
+     ],
+     [
+      "pallet_2",
+      -4.72,
+      -2.204
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 21.7,
+    "path_m": 10.82,
+    "min_clearance_m": 0.21
+   },
+   "suite": "warehouse-nav",
+   "scenario": "cross-aisle-transfer",
+   "run": 1,
+   "seed": 1867178367,
+   "wall_s": 1.95
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.983684622751956,
+    "wheel_friction": 1.870338117133818,
+    "robot_mass_scale": 1.0244764738514684,
+    "motor_gain_scale": 0.7600330283605133,
+    "lidar_noise_std": 0.028595106191915236,
+    "pallets": [
+     [
+      "pallet_0",
+      -4.086,
+      -1.701
+     ],
+     [
+      "pallet_1",
+      1.286,
+      1.295
+     ],
+     [
+      "pallet_2",
+      5.364,
+      -1.611
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 25.3,
+    "path_m": 13.93,
+    "min_clearance_m": 0.328
+   },
+   "suite": "warehouse-nav",
+   "scenario": "cross-aisle-transfer",
+   "run": 2,
+   "seed": 1867186286,
+   "wall_s": 3.1
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.8296467211370069,
+    "wheel_friction": 1.0367742546157803,
+    "robot_mass_scale": 1.0392703544905832,
+    "motor_gain_scale": 1.1825746624465054,
+    "lidar_noise_std": 0.011423123063698302,
+    "pallets": [
+     [
+      "pallet_0",
+      4.903,
+      -1.965
+     ],
+     [
+      "pallet_1",
+      1.292,
+      -1.451
+     ],
+     [
+      "pallet_2",
+      1.268,
+      2.915
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 26.2,
+    "path_m": 14.8,
+    "min_clearance_m": 0.342
+   },
+   "suite": "warehouse-nav",
+   "scenario": "cross-aisle-transfer",
+   "run": 3,
+   "seed": 1867194205,
+   "wall_s": 3.28
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.7766219979806784,
+    "wheel_friction": 1.0358320281090778,
+    "robot_mass_scale": 0.8931291300285967,
+    "motor_gain_scale": 1.118722345571038,
+    "lidar_noise_std": 0.015418428500153198,
+    "pallets": [
+     [
+      "pallet_0",
+      4.961,
+      -1.071
+     ],
+     [
+      "pallet_1",
+      -4.743,
+      0.187
+     ],
+     [
+      "pallet_2",
+      5.204,
+      0.588
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 18.85,
+    "path_m": 10.48,
+    "min_clearance_m": 0.356
+   },
+   "suite": "warehouse-nav",
+   "scenario": "cross-aisle-transfer",
+   "run": 4,
+   "seed": 1867202124,
+   "wall_s": 1.52
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.8670657933569468,
+    "wheel_friction": 1.007711961632364,
+    "robot_mass_scale": 1.350844966878563,
+    "motor_gain_scale": 1.1296261945993615,
+    "lidar_noise_std": 0.02193859109562329,
+    "pallets": [
+     [
+      "pallet_0",
+      0.85,
+      -1.805
+     ],
+     [
+      "pallet_1",
+      5.173,
+      0.46
+     ],
+     [
+      "pallet_2",
+      1.066,
+      -0.097
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 36.45,
+    "path_m": 18.89,
+    "min_clearance_m": 0.274
+   },
+   "suite": "warehouse-nav",
+   "scenario": "cross-aisle-transfer",
+   "run": 5,
+   "seed": 1867210043,
+   "wall_s": 3.35
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.8227066247584021,
+    "wheel_friction": 1.243518589714764,
+    "robot_mass_scale": 0.8643043885774464,
+    "motor_gain_scale": 1.0599328614246681,
+    "lidar_noise_std": 0.019007582650835686,
+    "pallets": [
+     [
+      "pallet_0",
+      1.323,
+      3.02
+     ],
+     [
+      "pallet_1",
+      -4.061,
+      -2.561
+     ],
+     [
+      "pallet_2",
+      5.441,
+      0.542
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 19.45,
+    "path_m": 10.39,
+    "min_clearance_m": 0.289
+   },
+   "suite": "warehouse-nav",
+   "scenario": "cross-aisle-transfer",
+   "run": 6,
+   "seed": 1867217962,
+   "wall_s": 1.55
+  },
+  {
+   "outcome": "fail",
+   "reason": "no path to goal on the map",
+   "params": {
+    "floor_friction": 0.8336298528453964,
+    "wheel_friction": 1.5333861920941443,
+    "robot_mass_scale": 0.9901146997155286,
+    "motor_gain_scale": 0.7326993602625518,
+    "lidar_noise_std": 0.02628598001034021,
+    "pallets": [
+     [
+      "pallet_0",
+      -4.735,
+      0.187
+     ],
+     [
+      "pallet_1",
+      0.667,
+      0.219
+     ],
+     [
+      "pallet_2",
+      -4.281,
+      -2.707
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 21.45,
+    "path_m": 11.94,
+    "min_clearance_m": 0.295
+   },
+   "suite": "warehouse-nav",
+   "scenario": "cross-aisle-transfer",
+   "run": 7,
+   "seed": 1867225881,
+   "wall_s": 2.38
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.8382978428910371,
+    "wheel_friction": 1.031014083993104,
+    "robot_mass_scale": 1.1219772368385421,
+    "motor_gain_scale": 1.1705913113837014,
+    "lidar_noise_std": 0.01478385007726889,
+    "pallets": [
+     [
+      "pallet_0",
+      1.416,
+      -0.736
+     ],
+     [
+      "pallet_1",
+      -4.45,
+      2.433
+     ],
+     [
+      "pallet_2",
+      -4.434,
+      -0.486
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 25.45,
+    "path_m": 12.57,
+    "min_clearance_m": 0.251
+   },
+   "suite": "warehouse-nav",
+   "scenario": "cross-aisle-transfer",
+   "run": 8,
+   "seed": 1867233800,
+   "wall_s": 2.86
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.003587265057074,
+    "wheel_friction": 1.6890620211992924,
+    "robot_mass_scale": 1.388153358250377,
+    "motor_gain_scale": 0.7977902961628196,
+    "lidar_noise_std": 0.006499085117503665,
+    "pallets": [
+     [
+      "pallet_0",
+      0.872,
+      -3.16
+     ],
+     [
+      "pallet_1",
+      -4.372,
+      0.339
+     ],
+     [
+      "pallet_2",
+      -4.233,
+      3.086
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 19.3,
+    "path_m": 10.21,
+    "min_clearance_m": 0.257
+   },
+   "suite": "warehouse-nav",
+   "scenario": "cross-aisle-transfer",
+   "run": 9,
+   "seed": 1867241719,
+   "wall_s": 1.44
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.8488792967713628,
+    "wheel_friction": 1.9612250759608933,
+    "robot_mass_scale": 1.089990911415459,
+    "motor_gain_scale": 0.8535316928483125,
+    "lidar_noise_std": 0.013164111043854163,
+    "pallets": [
+     [
+      "pallet_0",
+      0.647,
+      1.767
+     ],
+     [
+      "pallet_1",
+      5.472,
+      2.514
+     ],
+     [
+      "pallet_2",
+      5.076,
+      -1.873
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 25.05,
+    "path_m": 13.76,
+    "min_clearance_m": 0.34
+   },
+   "suite": "warehouse-nav",
+   "scenario": "cross-aisle-transfer",
+   "run": 10,
+   "seed": 1867249638,
+   "wall_s": 2.09
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.9712209585386069,
+    "wheel_friction": 1.7398836345086617,
+    "robot_mass_scale": 1.2176186931821262,
+    "motor_gain_scale": 0.9445085247816746,
+    "lidar_noise_std": 0.007790775300250803,
+    "pallets": [
+     [
+      "pallet_0",
+      5.543,
+      2.583
+     ],
+     [
+      "pallet_1",
+      -4.124,
+      -0.806
+     ],
+     [
+      "pallet_2",
+      5.593,
+      -2.068
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 18.8,
+    "path_m": 10.47,
+    "min_clearance_m": 0.373
+   },
+   "suite": "warehouse-nav",
+   "scenario": "cross-aisle-transfer",
+   "run": 11,
+   "seed": 1867257557,
+   "wall_s": 1.34
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.1692610030573682,
+    "wheel_friction": 1.9120423477212922,
+    "robot_mass_scale": 0.8177460153519428,
+    "motor_gain_scale": 0.8989611350843578,
+    "lidar_noise_std": 0.018117469712249496,
+    "pallets": [
+     [
+      "pallet_0",
+      5.202,
+      2.957
+     ],
+     [
+      "pallet_1",
+      -4.762,
+      2.683
+     ],
+     [
+      "pallet_2",
+      5.068,
+      1.412
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 19.4,
+    "path_m": 10.34,
+    "min_clearance_m": 0.253
+   },
+   "suite": "warehouse-nav",
+   "scenario": "cross-aisle-transfer",
+   "run": 12,
+   "seed": 1867265476,
+   "wall_s": 1.79
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.1651600901236105,
+    "wheel_friction": 1.5425002483955623,
+    "robot_mass_scale": 1.0089840475659353,
+    "motor_gain_scale": 1.1012815741897781,
+    "lidar_noise_std": 0.01918041180489071,
+    "pallets": [
+     [
+      "pallet_0",
+      5.307,
+      -0.065
+     ],
+     [
+      "pallet_1",
+      -4.338,
+      -0.16
+     ],
+     [
+      "pallet_2",
+      -4.038,
+      1.088
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 19.5,
+    "path_m": 10.38,
+    "min_clearance_m": 0.236
+   },
+   "suite": "warehouse-nav",
+   "scenario": "cross-aisle-transfer",
+   "run": 13,
+   "seed": 1867273395,
+   "wall_s": 1.68
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.1253431951105908,
+    "wheel_friction": 1.3248676896387512,
+    "robot_mass_scale": 1.1439288223769586,
+    "motor_gain_scale": 1.0937862696706502,
+    "lidar_noise_std": 0.017588570345894585,
+    "pallets": [
+     [
+      "pallet_0",
+      4.989,
+      2.725
+     ],
+     [
+      "pallet_1",
+      0.689,
+      -0.209
+     ],
+     [
+      "pallet_2",
+      -4.744,
+      -2.024
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 26.95,
+    "path_m": 14.75,
+    "min_clearance_m": 0.234
+   },
+   "suite": "warehouse-nav",
+   "scenario": "cross-aisle-transfer",
+   "run": 14,
+   "seed": 1867281314,
+   "wall_s": 3.49
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.9621036583029157,
+    "wheel_friction": 1.4879722685877521,
+    "robot_mass_scale": 0.8296727303363016,
+    "motor_gain_scale": 1.1795736717199348,
+    "lidar_noise_std": 0.025914130885365337,
+    "pallets": [
+     [
+      "pallet_0",
+      -4.645,
+      -2.838
+     ],
+     [
+      "pallet_1",
+      5.268,
+      -1.903
+     ],
+     [
+      "pallet_2",
+      5.398,
+      -0.653
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 18.9,
+    "path_m": 10.58,
+    "min_clearance_m": 0.369
+   },
+   "suite": "warehouse-nav",
+   "scenario": "cross-aisle-transfer",
+   "run": 15,
+   "seed": 1867289233,
+   "wall_s": 1.56
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.1838531458947044,
+    "wheel_friction": 1.4621371573186999,
+    "robot_mass_scale": 1.2759162250392513,
+    "motor_gain_scale": 0.7202016985746188,
+    "lidar_noise_std": 0.02594193818778686,
+    "pallets": [
+     [
+      "pallet_0",
+      5.48,
+      1.761
+     ],
+     [
+      "pallet_1",
+      1.391,
+      -1.491
+     ],
+     [
+      "pallet_2",
+      -4.259,
+      2.492
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 20.3,
+    "path_m": 10.52,
+    "min_clearance_m": 0.244
+   },
+   "suite": "warehouse-nav",
+   "scenario": "cross-aisle-transfer",
+   "run": 16,
+   "seed": 1867297152,
+   "wall_s": 1.82
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 0.7811778372110783,
+    "wheel_friction": 1.7027314551296195,
+    "robot_mass_scale": 0.9756107877868841,
+    "motor_gain_scale": 0.9432817145044206,
+    "lidar_noise_std": 0.02009588783803,
+    "pallets": [
+     [
+      "pallet_0",
+      5.351,
+      -1.582
+     ],
+     [
+      "pallet_1",
+      -4.207,
+      0.224
+     ],
+     [
+      "pallet_2",
+      1.337,
+      -2.117
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 27.55,
+    "path_m": 15.75,
+    "min_clearance_m": 0.32
+   },
+   "suite": "warehouse-nav",
+   "scenario": "cross-aisle-transfer",
+   "run": 17,
+   "seed": 1867305071,
+   "wall_s": 2.34
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.098649749293397,
+    "wheel_friction": 1.8244266346396767,
+    "robot_mass_scale": 1.3825961528096893,
+    "motor_gain_scale": 0.8781125307733797,
+    "lidar_noise_std": 0.022298245282727894,
+    "pallets": [
+     [
+      "pallet_0",
+      -4.215,
+      2.563
+     ],
+     [
+      "pallet_1",
+      4.931,
+      1.49
+     ],
+     [
+      "pallet_2",
+      -4.304,
+      -1.115
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 19.65,
+    "path_m": 10.44,
+    "min_clearance_m": 0.261
+   },
+   "suite": "warehouse-nav",
+   "scenario": "cross-aisle-transfer",
+   "run": 18,
+   "seed": 1867312990,
+   "wall_s": 1.83
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "floor_friction": 1.0157072917457746,
+    "wheel_friction": 1.597737408762046,
+    "robot_mass_scale": 0.8451859169155544,
+    "motor_gain_scale": 0.8253556716528871,
+    "lidar_noise_std": 0.008654243577941874,
+    "pallets": [
+     [
+      "pallet_0",
+      0.51,
+      1.774
+     ],
+     [
+      "pallet_1",
+      1.458,
+      -0.254
+     ],
+     [
+      "pallet_2",
+      -4.325,
+      1.012
+     ]
+    ],
+    "pallet_redraws": 0
+   },
+   "metrics": {
+    "time_s": 29.7,
+    "path_m": 16.41,
+    "min_clearance_m": 0.25
+   },
+   "suite": "warehouse-nav",
+   "scenario": "cross-aisle-transfer",
+   "run": 19,
+   "seed": 1867320909,
+   "wall_s": 2.37
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.1597952765103376,
+    "payload_kg": 0.1083145038046815,
+    "gain_scale": 1.1483033198614658,
+    "damping_scale": 0.9417070447557285
+   },
+   "metrics": {
+    "cycle_time_s": 2.78,
+    "max_tracking_error_rad": 0.00116,
+    "max_final_error_mm": 0.22
+   },
+   "suite": "cell-reach",
+   "scenario": "approach-bin-a",
+   "run": 0,
+   "seed": 1959272812,
+   "wall_s": 0.07
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.0258032074177827,
+    "payload_kg": 1.1093466733309534,
+    "gain_scale": 1.0459093674303985,
+    "damping_scale": 0.7849177112974082
+   },
+   "metrics": {
+    "cycle_time_s": 2.89,
+    "max_tracking_error_rad": 0.00232,
+    "max_final_error_mm": 0.34
+   },
+   "suite": "cell-reach",
+   "scenario": "approach-bin-a",
+   "run": 1,
+   "seed": 1959280731,
+   "wall_s": 0.07
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.1777709350106307,
+    "payload_kg": 1.3877647684733039,
+    "gain_scale": 1.1355384736302747,
+    "damping_scale": 1.4283800470026145
+   },
+   "metrics": {
+    "cycle_time_s": 2.81,
+    "max_tracking_error_rad": 0.00272,
+    "max_final_error_mm": 0.45
+   },
+   "suite": "cell-reach",
+   "scenario": "approach-bin-a",
+   "run": 2,
+   "seed": 1959288650,
+   "wall_s": 0.07
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.8371599529480817,
+    "payload_kg": 0.39840960178927576,
+    "gain_scale": 1.1790020703232784,
+    "damping_scale": 0.9962340874044708
+   },
+   "metrics": {
+    "cycle_time_s": 2.85,
+    "max_tracking_error_rad": 0.00108,
+    "max_final_error_mm": 0.37
+   },
+   "suite": "cell-reach",
+   "scenario": "approach-bin-a",
+   "run": 3,
+   "seed": 1959296569,
+   "wall_s": 0.07
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.8037457692751815,
+    "payload_kg": 1.3302701030750659,
+    "gain_scale": 0.9545804313811869,
+    "damping_scale": 1.2446893625253672
+   },
+   "metrics": {
+    "cycle_time_s": 2.81,
+    "max_tracking_error_rad": 0.00289,
+    "max_final_error_mm": 0.41
+   },
+   "suite": "cell-reach",
+   "scenario": "approach-bin-a",
+   "run": 4,
+   "seed": 1959304488,
+   "wall_s": 0.07
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.9095549147762724,
+    "payload_kg": 0.843121417447832,
+    "gain_scale": 0.8313135263992066,
+    "damping_scale": 0.7774929509728276
+   },
+   "metrics": {
+    "cycle_time_s": 2.72,
+    "max_tracking_error_rad": 0.00268,
+    "max_final_error_mm": 0.53
+   },
+   "suite": "cell-reach",
+   "scenario": "approach-bin-a",
+   "run": 5,
+   "seed": 1959312407,
+   "wall_s": 0.06
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.267948254383369,
+    "payload_kg": 0.41572394481050073,
+    "gain_scale": 1.0691921620306,
+    "damping_scale": 1.2616900152361104
+   },
+   "metrics": {
+    "cycle_time_s": 2.8,
+    "max_tracking_error_rad": 0.00179,
+    "max_final_error_mm": 0.31
+   },
+   "suite": "cell-reach",
+   "scenario": "approach-bin-a",
+   "run": 6,
+   "seed": 1959320326,
+   "wall_s": 0.04
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.0714432661861195,
+    "payload_kg": 0.2995336455942543,
+    "gain_scale": 0.8235663220033991,
+    "damping_scale": 1.2748794683612297
+   },
+   "metrics": {
+    "cycle_time_s": 2.89,
+    "max_tracking_error_rad": 0.00192,
+    "max_final_error_mm": 0.51
+   },
+   "suite": "cell-reach",
+   "scenario": "approach-bin-a",
+   "run": 7,
+   "seed": 1959328245,
+   "wall_s": 0.07
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.9856211385666145,
+    "payload_kg": 0.8976335688746337,
+    "gain_scale": 1.0103424792921396,
+    "damping_scale": 0.9125167314164853
+   },
+   "metrics": {
+    "cycle_time_s": 2.87,
+    "max_tracking_error_rad": 0.00204,
+    "max_final_error_mm": 0.56
+   },
+   "suite": "cell-reach",
+   "scenario": "approach-bin-a",
+   "run": 8,
+   "seed": 1959336164,
+   "wall_s": 0.04
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.9309051808390741,
+    "payload_kg": 1.1237037741970208,
+    "gain_scale": 0.8229357078092987,
+    "damping_scale": 1.1202631460214585
+   },
+   "metrics": {
+    "cycle_time_s": 2.8,
+    "max_tracking_error_rad": 0.00306,
+    "max_final_error_mm": 0.46
+   },
+   "suite": "cell-reach",
+   "scenario": "approach-bin-a",
+   "run": 9,
+   "seed": 1959344083,
+   "wall_s": 0.07
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.2427206677580043,
+    "payload_kg": 0.09905168399025449,
+    "gain_scale": 0.9400522976395697,
+    "damping_scale": 1.4663499095456087
+   },
+   "metrics": {
+    "cycle_time_s": 2.76,
+    "max_tracking_error_rad": 0.00173,
+    "max_final_error_mm": 0.28
+   },
+   "suite": "cell-reach",
+   "scenario": "approach-bin-a",
+   "run": 10,
+   "seed": 1959352002,
+   "wall_s": 0.04
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.8567545382666265,
+    "payload_kg": 0.21865138359217973,
+    "gain_scale": 1.100978756809518,
+    "damping_scale": 1.0842848014322832
+   },
+   "metrics": {
+    "cycle_time_s": 2.86,
+    "max_tracking_error_rad": 0.00103,
+    "max_final_error_mm": 0.3
+   },
+   "suite": "cell-reach",
+   "scenario": "approach-bin-a",
+   "run": 11,
+   "seed": 1959359921,
+   "wall_s": 0.07
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.8320343107348751,
+    "payload_kg": 0.5993988154658831,
+    "gain_scale": 0.9797998703870858,
+    "damping_scale": 0.9457288864160001
+   },
+   "metrics": {
+    "cycle_time_s": 2.81,
+    "max_tracking_error_rad": 0.00162,
+    "max_final_error_mm": 0.29
+   },
+   "suite": "cell-reach",
+   "scenario": "approach-bin-a",
+   "run": 12,
+   "seed": 1959367840,
+   "wall_s": 0.07
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.216901420115813,
+    "payload_kg": 0.37701205607420524,
+    "gain_scale": 0.9815482491283265,
+    "damping_scale": 1.4172389746058345
+   },
+   "metrics": {
+    "cycle_time_s": 2.87,
+    "max_tracking_error_rad": 0.00189,
+    "max_final_error_mm": 0.39
+   },
+   "suite": "cell-reach",
+   "scenario": "approach-bin-a",
+   "run": 13,
+   "seed": 1959375759,
+   "wall_s": 0.04
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.0891695418173866,
+    "payload_kg": 0.39060376050215595,
+    "gain_scale": 1.1460973541551795,
+    "damping_scale": 1.0817862213969331
+   },
+   "metrics": {
+    "cycle_time_s": 2.87,
+    "max_tracking_error_rad": 0.00138,
+    "max_final_error_mm": 0.32
+   },
+   "suite": "cell-reach",
+   "scenario": "approach-bin-a",
+   "run": 14,
+   "seed": 1959383678,
+   "wall_s": 0.07
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.060927156839031,
+    "payload_kg": 0.1677304455003007,
+    "gain_scale": 0.8918872702579665,
+    "damping_scale": 0.9454863065603164
+   },
+   "metrics": {
+    "cycle_time_s": 2.85,
+    "max_tracking_error_rad": 0.00143,
+    "max_final_error_mm": 0.2
+   },
+   "suite": "cell-reach",
+   "scenario": "approach-bin-a",
+   "run": 15,
+   "seed": 1959391597,
+   "wall_s": 0.04
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.1782290938742623,
+    "payload_kg": 1.3060016985792167,
+    "gain_scale": 0.9597358380794179,
+    "damping_scale": 1.3800967865425466
+   },
+   "metrics": {
+    "cycle_time_s": 2.88,
+    "max_tracking_error_rad": 0.00309,
+    "max_final_error_mm": 0.53
+   },
+   "suite": "cell-reach",
+   "scenario": "approach-bin-a",
+   "run": 16,
+   "seed": 1959399516,
+   "wall_s": 0.07
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.8094755302375227,
+    "payload_kg": 1.284545410935144,
+    "gain_scale": 0.9243455499505828,
+    "damping_scale": 1.1047130824566134
+   },
+   "metrics": {
+    "cycle_time_s": 2.72,
+    "max_tracking_error_rad": 0.00317,
+    "max_final_error_mm": 0.42
+   },
+   "suite": "cell-reach",
+   "scenario": "approach-bin-a",
+   "run": 17,
+   "seed": 1959407435,
+   "wall_s": 0.04
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.0135778873611012,
+    "payload_kg": 0.6380398497702224,
+    "gain_scale": 1.0874043117048635,
+    "damping_scale": 1.4658813388940013
+   },
+   "metrics": {
+    "cycle_time_s": 2.8,
+    "max_tracking_error_rad": 0.00184,
+    "max_final_error_mm": 0.31
+   },
+   "suite": "cell-reach",
+   "scenario": "approach-bin-a",
+   "run": 18,
+   "seed": 1959415354,
+   "wall_s": 0.06
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.0390478288682183,
+    "payload_kg": 1.1714979768500484,
+    "gain_scale": 0.8054325301564672,
+    "damping_scale": 0.9170433422663079
+   },
+   "metrics": {
+    "cycle_time_s": 2.74,
+    "max_tracking_error_rad": 0.00363,
+    "max_final_error_mm": 0.48
+   },
+   "suite": "cell-reach",
+   "scenario": "approach-bin-a",
+   "run": 19,
+   "seed": 1959423273,
+   "wall_s": 0.04
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.8711729363479972,
+    "payload_kg": 0.6147544368326363,
+    "gain_scale": 1.005399106878551,
+    "damping_scale": 1.227208513906065
+   },
+   "metrics": {
+    "cycle_time_s": 8.35,
+    "max_tracking_error_rad": 0.00252,
+    "max_final_error_mm": 0.73
+   },
+   "suite": "cell-reach",
+   "scenario": "bin-a-to-bin-b-transfer",
+   "run": 0,
+   "seed": 1343229735,
+   "wall_s": 0.18
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.1256857476521642,
+    "payload_kg": 0.5290943196987281,
+    "gain_scale": 1.1486686569835316,
+    "damping_scale": 1.1550320475873201
+   },
+   "metrics": {
+    "cycle_time_s": 8.38,
+    "max_tracking_error_rad": 0.00216,
+    "max_final_error_mm": 0.63
+   },
+   "suite": "cell-reach",
+   "scenario": "bin-a-to-bin-b-transfer",
+   "run": 1,
+   "seed": 1343237654,
+   "wall_s": 0.11
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.9226495879253522,
+    "payload_kg": 0.390229669842518,
+    "gain_scale": 0.879348718874359,
+    "damping_scale": 0.7825342267899945
+   },
+   "metrics": {
+    "cycle_time_s": 9.79,
+    "max_tracking_error_rad": 0.00226,
+    "max_final_error_mm": 0.42
+   },
+   "suite": "cell-reach",
+   "scenario": "bin-a-to-bin-b-transfer",
+   "run": 2,
+   "seed": 1343245573,
+   "wall_s": 0.22
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.9247537277152142,
+    "payload_kg": 1.1201984530779985,
+    "gain_scale": 1.1959516714124807,
+    "damping_scale": 1.1317804758233185
+   },
+   "metrics": {
+    "cycle_time_s": 8.35,
+    "max_tracking_error_rad": 0.00223,
+    "max_final_error_mm": 0.97
+   },
+   "suite": "cell-reach",
+   "scenario": "bin-a-to-bin-b-transfer",
+   "run": 3,
+   "seed": 1343253492,
+   "wall_s": 0.11
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.9158380444600918,
+    "payload_kg": 1.128446617261698,
+    "gain_scale": 1.1327823313292076,
+    "damping_scale": 1.1258968533854767
+   },
+   "metrics": {
+    "cycle_time_s": 8.07,
+    "max_tracking_error_rad": 0.0023,
+    "max_final_error_mm": 1.02
+   },
+   "suite": "cell-reach",
+   "scenario": "bin-a-to-bin-b-transfer",
+   "run": 4,
+   "seed": 1343261411,
+   "wall_s": 0.18
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.8641728890428162,
+    "payload_kg": 0.23349028638650304,
+    "gain_scale": 1.0151941066004004,
+    "damping_scale": 1.0275841383200368
+   },
+   "metrics": {
+    "cycle_time_s": 8.35,
+    "max_tracking_error_rad": 0.00226,
+    "max_final_error_mm": 0.66
+   },
+   "suite": "cell-reach",
+   "scenario": "bin-a-to-bin-b-transfer",
+   "run": 5,
+   "seed": 1343269330,
+   "wall_s": 0.17
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.0818339866120263,
+    "payload_kg": 0.10310966721092407,
+    "gain_scale": 0.9914116260527127,
+    "damping_scale": 1.498872204729507
+   },
+   "metrics": {
+    "cycle_time_s": 8.16,
+    "max_tracking_error_rad": 0.00284,
+    "max_final_error_mm": 0.79
+   },
+   "suite": "cell-reach",
+   "scenario": "bin-a-to-bin-b-transfer",
+   "run": 6,
+   "seed": 1343277249,
+   "wall_s": 0.11
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.028894717726421,
+    "payload_kg": 0.6768063228701744,
+    "gain_scale": 0.8019631136040167,
+    "damping_scale": 1.0982945900585526
+   },
+   "metrics": {
+    "cycle_time_s": 8.18,
+    "max_tracking_error_rad": 0.0028,
+    "max_final_error_mm": 0.63
+   },
+   "suite": "cell-reach",
+   "scenario": "bin-a-to-bin-b-transfer",
+   "run": 7,
+   "seed": 1343285168,
+   "wall_s": 0.18
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.8615083436468838,
+    "payload_kg": 0.9227209770030825,
+    "gain_scale": 0.9976822419479738,
+    "damping_scale": 1.3448864409400172
+   },
+   "metrics": {
+    "cycle_time_s": 8.36,
+    "max_tracking_error_rad": 0.00223,
+    "max_final_error_mm": 0.56
+   },
+   "suite": "cell-reach",
+   "scenario": "bin-a-to-bin-b-transfer",
+   "run": 8,
+   "seed": 1343293087,
+   "wall_s": 0.12
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.8010617291738074,
+    "payload_kg": 1.1891610620529471,
+    "gain_scale": 0.891978728808614,
+    "damping_scale": 0.9776443301030715
+   },
+   "metrics": {
+    "cycle_time_s": 8.12,
+    "max_tracking_error_rad": 0.0029,
+    "max_final_error_mm": 0.78
+   },
+   "suite": "cell-reach",
+   "scenario": "bin-a-to-bin-b-transfer",
+   "run": 9,
+   "seed": 1343301006,
+   "wall_s": 0.17
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.9336757313872875,
+    "payload_kg": 1.3854008348767186,
+    "gain_scale": 1.1599729849353846,
+    "damping_scale": 1.2516895696126156
+   },
+   "metrics": {
+    "cycle_time_s": 8.38,
+    "max_tracking_error_rad": 0.0026,
+    "max_final_error_mm": 0.49
+   },
+   "suite": "cell-reach",
+   "scenario": "bin-a-to-bin-b-transfer",
+   "run": 10,
+   "seed": 1343308925,
+   "wall_s": 0.12
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.1704893528414066,
+    "payload_kg": 1.3883280557478188,
+    "gain_scale": 1.0530084681037168,
+    "damping_scale": 1.2197010295113713
+   },
+   "metrics": {
+    "cycle_time_s": 8.38,
+    "max_tracking_error_rad": 0.00274,
+    "max_final_error_mm": 0.65
+   },
+   "suite": "cell-reach",
+   "scenario": "bin-a-to-bin-b-transfer",
+   "run": 11,
+   "seed": 1343316844,
+   "wall_s": 0.2
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.0207910155967548,
+    "payload_kg": 1.3106965200390606,
+    "gain_scale": 1.1285289154522942,
+    "damping_scale": 1.2909683926012214
+   },
+   "metrics": {
+    "cycle_time_s": 8.41,
+    "max_tracking_error_rad": 0.00271,
+    "max_final_error_mm": 0.72
+   },
+   "suite": "cell-reach",
+   "scenario": "bin-a-to-bin-b-transfer",
+   "run": 12,
+   "seed": 1343324763,
+   "wall_s": 0.11
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.0927750876034479,
+    "payload_kg": 0.3965412888233398,
+    "gain_scale": 0.9602857789759318,
+    "damping_scale": 0.8043195177987948
+   },
+   "metrics": {
+    "cycle_time_s": 8.32,
+    "max_tracking_error_rad": 0.00245,
+    "max_final_error_mm": 0.86
+   },
+   "suite": "cell-reach",
+   "scenario": "bin-a-to-bin-b-transfer",
+   "run": 13,
+   "seed": 1343332682,
+   "wall_s": 0.18
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.026795307941926,
+    "payload_kg": 0.7626089869558158,
+    "gain_scale": 0.9893469166225309,
+    "damping_scale": 1.0268783054809427
+   },
+   "metrics": {
+    "cycle_time_s": 8.23,
+    "max_tracking_error_rad": 0.00218,
+    "max_final_error_mm": 0.61
+   },
+   "suite": "cell-reach",
+   "scenario": "bin-a-to-bin-b-transfer",
+   "run": 14,
+   "seed": 1343340601,
+   "wall_s": 0.11
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.9797772757963741,
+    "payload_kg": 0.3937302107262366,
+    "gain_scale": 0.9225183066658139,
+    "damping_scale": 1.4874941644086022
+   },
+   "metrics": {
+    "cycle_time_s": 8.15,
+    "max_tracking_error_rad": 0.0034,
+    "max_final_error_mm": 0.79
+   },
+   "suite": "cell-reach",
+   "scenario": "bin-a-to-bin-b-transfer",
+   "run": 15,
+   "seed": 1343348520,
+   "wall_s": 0.18
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.961649046051748,
+    "payload_kg": 1.0085403721875676,
+    "gain_scale": 1.0923111447261071,
+    "damping_scale": 1.421860304608823
+   },
+   "metrics": {
+    "cycle_time_s": 8.26,
+    "max_tracking_error_rad": 0.00355,
+    "max_final_error_mm": 0.38
+   },
+   "suite": "cell-reach",
+   "scenario": "bin-a-to-bin-b-transfer",
+   "run": 16,
+   "seed": 1343356439,
+   "wall_s": 0.18
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.8480761303954908,
+    "payload_kg": 1.2738884628632112,
+    "gain_scale": 0.8907829421086461,
+    "damping_scale": 1.1090157377651315
+   },
+   "metrics": {
+    "cycle_time_s": 8.14,
+    "max_tracking_error_rad": 0.00352,
+    "max_final_error_mm": 1.02
+   },
+   "suite": "cell-reach",
+   "scenario": "bin-a-to-bin-b-transfer",
+   "run": 17,
+   "seed": 1343364358,
+   "wall_s": 0.11
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.9773533180372111,
+    "payload_kg": 1.0035838081871398,
+    "gain_scale": 0.9931690633242036,
+    "damping_scale": 1.0268233580890682
+   },
+   "metrics": {
+    "cycle_time_s": 8.21,
+    "max_tracking_error_rad": 0.00298,
+    "max_final_error_mm": 0.88
+   },
+   "suite": "cell-reach",
+   "scenario": "bin-a-to-bin-b-transfer",
+   "run": 18,
+   "seed": 1343372277,
+   "wall_s": 0.12
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.069882043620243,
+    "payload_kg": 1.0967448570255265,
+    "gain_scale": 0.8333905592315094,
+    "damping_scale": 1.388977585837136
+   },
+   "metrics": {
+    "cycle_time_s": 8.4,
+    "max_tracking_error_rad": 0.00436,
+    "max_final_error_mm": 0.84
+   },
+   "suite": "cell-reach",
+   "scenario": "bin-a-to-bin-b-transfer",
+   "run": 19,
+   "seed": 1343380196,
+   "wall_s": 0.19
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.8967658685356028,
+    "payload_kg": 1.1606202329915853,
+    "gain_scale": 0.9862511196823727,
+    "damping_scale": 1.1260238789450498
+   },
+   "metrics": {
+    "cycle_time_s": 3.44,
+    "max_tracking_error_rad": 0.00403,
+    "max_final_error_mm": 1.89
+   },
+   "suite": "cell-reach",
+   "scenario": "conveyor-pick",
+   "run": 0,
+   "seed": 310512808,
+   "wall_s": 0.05
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.1145961650450753,
+    "payload_kg": 0.9685626869590686,
+    "gain_scale": 1.1698554126934788,
+    "damping_scale": 1.4545253603057886
+   },
+   "metrics": {
+    "cycle_time_s": 3.25,
+    "max_tracking_error_rad": 0.00522,
+    "max_final_error_mm": 1.77
+   },
+   "suite": "cell-reach",
+   "scenario": "conveyor-pick",
+   "run": 1,
+   "seed": 310520727,
+   "wall_s": 0.08
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.2384272125035982,
+    "payload_kg": 0.8047826063590108,
+    "gain_scale": 1.0873829288546264,
+    "damping_scale": 1.3520789799079929
+   },
+   "metrics": {
+    "cycle_time_s": 3.24,
+    "max_tracking_error_rad": 0.00545,
+    "max_final_error_mm": 2.08
+   },
+   "suite": "cell-reach",
+   "scenario": "conveyor-pick",
+   "run": 2,
+   "seed": 310528646,
+   "wall_s": 0.05
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.8473820062372344,
+    "payload_kg": 0.14650901630151125,
+    "gain_scale": 1.1155591787599755,
+    "damping_scale": 1.4645805200690059
+   },
+   "metrics": {
+    "cycle_time_s": 4.78,
+    "max_tracking_error_rad": 0.00195,
+    "max_final_error_mm": 0.97
+   },
+   "suite": "cell-reach",
+   "scenario": "conveyor-pick",
+   "run": 3,
+   "seed": 310536565,
+   "wall_s": 0.07
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.2658589395974502,
+    "payload_kg": 0.5471174722238684,
+    "gain_scale": 1.1158500685304669,
+    "damping_scale": 0.7523368460471337
+   },
+   "metrics": {
+    "cycle_time_s": 3.26,
+    "max_tracking_error_rad": 0.0043,
+    "max_final_error_mm": 1.64
+   },
+   "suite": "cell-reach",
+   "scenario": "conveyor-pick",
+   "run": 4,
+   "seed": 310544484,
+   "wall_s": 0.05
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.1613446209602976,
+    "payload_kg": 0.8045704881444862,
+    "gain_scale": 1.0010239113495245,
+    "damping_scale": 1.1922650474416159
+   },
+   "metrics": {
+    "cycle_time_s": 3.24,
+    "max_tracking_error_rad": 0.00522,
+    "max_final_error_mm": 2.01
+   },
+   "suite": "cell-reach",
+   "scenario": "conveyor-pick",
+   "run": 5,
+   "seed": 310552403,
+   "wall_s": 0.07
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.8244231040425636,
+    "payload_kg": 1.334231905244906,
+    "gain_scale": 1.184513307436665,
+    "damping_scale": 1.4939664104629833
+   },
+   "metrics": {
+    "cycle_time_s": 3.5,
+    "max_tracking_error_rad": 0.00355,
+    "max_final_error_mm": 1.46
+   },
+   "suite": "cell-reach",
+   "scenario": "conveyor-pick",
+   "run": 6,
+   "seed": 310560322,
+   "wall_s": 0.05
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.8417096290550218,
+    "payload_kg": 0.32030958254724257,
+    "gain_scale": 1.1582380008490125,
+    "damping_scale": 1.3403995163815314
+   },
+   "metrics": {
+    "cycle_time_s": 3.49,
+    "max_tracking_error_rad": 0.00204,
+    "max_final_error_mm": 0.88
+   },
+   "suite": "cell-reach",
+   "scenario": "conveyor-pick",
+   "run": 7,
+   "seed": 310568241,
+   "wall_s": 0.05
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.2147684195248505,
+    "payload_kg": 1.199935630872924,
+    "gain_scale": 1.0411682582409558,
+    "damping_scale": 1.3657207764780606
+   },
+   "metrics": {
+    "cycle_time_s": 3.38,
+    "max_tracking_error_rad": 0.00514,
+    "max_final_error_mm": 2.17
+   },
+   "suite": "cell-reach",
+   "scenario": "conveyor-pick",
+   "run": 8,
+   "seed": 310576160,
+   "wall_s": 0.08
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.1849276638952455,
+    "payload_kg": 1.4068430493146518,
+    "gain_scale": 1.1491005539357448,
+    "damping_scale": 0.7037456490778027
+   },
+   "metrics": {
+    "cycle_time_s": 4.85,
+    "max_tracking_error_rad": 0.0019,
+    "max_final_error_mm": 1.22
+   },
+   "suite": "cell-reach",
+   "scenario": "conveyor-pick",
+   "run": 9,
+   "seed": 310584079,
+   "wall_s": 0.08
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.8499722874527893,
+    "payload_kg": 1.18025014098644,
+    "gain_scale": 1.088504690108648,
+    "damping_scale": 1.2395109254383931
+   },
+   "metrics": {
+    "cycle_time_s": 3.37,
+    "max_tracking_error_rad": 0.00441,
+    "max_final_error_mm": 1.67
+   },
+   "suite": "cell-reach",
+   "scenario": "conveyor-pick",
+   "run": 10,
+   "seed": 310591998,
+   "wall_s": 0.05
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.9897892139658903,
+    "payload_kg": 1.1129977325781666,
+    "gain_scale": 0.9729104210974248,
+    "damping_scale": 1.450207072026748
+   },
+   "metrics": {
+    "cycle_time_s": 3.26,
+    "max_tracking_error_rad": 0.00599,
+    "max_final_error_mm": 2.21
+   },
+   "suite": "cell-reach",
+   "scenario": "conveyor-pick",
+   "run": 11,
+   "seed": 310599917,
+   "wall_s": 0.05
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.924994926949327,
+    "payload_kg": 0.46325021535727995,
+    "gain_scale": 0.8623020756253464,
+    "damping_scale": 0.8511665582128306
+   },
+   "metrics": {
+    "cycle_time_s": 4.81,
+    "max_tracking_error_rad": 0.00105,
+    "max_final_error_mm": 1.13
+   },
+   "suite": "cell-reach",
+   "scenario": "conveyor-pick",
+   "run": 12,
+   "seed": 310607836,
+   "wall_s": 0.07
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.2039585223612526,
+    "payload_kg": 0.5408015899894075,
+    "gain_scale": 1.0078651289641158,
+    "damping_scale": 0.8095958258214475
+   },
+   "metrics": {
+    "cycle_time_s": 3.43,
+    "max_tracking_error_rad": 0.00376,
+    "max_final_error_mm": 1.61
+   },
+   "suite": "cell-reach",
+   "scenario": "conveyor-pick",
+   "run": 13,
+   "seed": 310615755,
+   "wall_s": 0.05
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.878821438781421,
+    "payload_kg": 1.1794148036734113,
+    "gain_scale": 1.166404548263283,
+    "damping_scale": 0.9197622265617647
+   },
+   "metrics": {
+    "cycle_time_s": 3.4,
+    "max_tracking_error_rad": 0.00372,
+    "max_final_error_mm": 1.6
+   },
+   "suite": "cell-reach",
+   "scenario": "conveyor-pick",
+   "run": 14,
+   "seed": 310623674,
+   "wall_s": 0.05
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.2502693023655613,
+    "payload_kg": 1.4525725867138377,
+    "gain_scale": 0.8611524283955058,
+    "damping_scale": 1.1091459676062292
+   },
+   "metrics": {
+    "cycle_time_s": 4.79,
+    "max_tracking_error_rad": 0.00241,
+    "max_final_error_mm": 1.45
+   },
+   "suite": "cell-reach",
+   "scenario": "conveyor-pick",
+   "run": 15,
+   "seed": 310631593,
+   "wall_s": 0.12
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.204971642789966,
+    "payload_kg": 1.303917378571904,
+    "gain_scale": 0.8850224168048954,
+    "damping_scale": 1.4632900126731467
+   },
+   "metrics": {
+    "cycle_time_s": 4.76,
+    "max_tracking_error_rad": 0.00217,
+    "max_final_error_mm": 1.27
+   },
+   "suite": "cell-reach",
+   "scenario": "conveyor-pick",
+   "run": 16,
+   "seed": 310639512,
+   "wall_s": 0.08
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.9466479188944232,
+    "payload_kg": 0.019613097907483612,
+    "gain_scale": 0.9628492872303269,
+    "damping_scale": 0.9525426084202596
+   },
+   "metrics": {
+    "cycle_time_s": 3.21,
+    "max_tracking_error_rad": 0.00343,
+    "max_final_error_mm": 1.19
+   },
+   "suite": "cell-reach",
+   "scenario": "conveyor-pick",
+   "run": 17,
+   "seed": 310647431,
+   "wall_s": 0.05
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.8686996997427263,
+    "payload_kg": 0.6255184818380344,
+    "gain_scale": 0.8386520368182784,
+    "damping_scale": 0.8930285537775506
+   },
+   "metrics": {
+    "cycle_time_s": 3.39,
+    "max_tracking_error_rad": 0.00389,
+    "max_final_error_mm": 1.67
+   },
+   "suite": "cell-reach",
+   "scenario": "conveyor-pick",
+   "run": 18,
+   "seed": 310655350,
+   "wall_s": 0.06
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.1976492158398355,
+    "payload_kg": 0.1644066235377608,
+    "gain_scale": 0.9971857366611717,
+    "damping_scale": 1.4185045692077902
+   },
+   "metrics": {
+    "cycle_time_s": 4.73,
+    "max_tracking_error_rad": 0.00147,
+    "max_final_error_mm": 0.96
+   },
+   "suite": "cell-reach",
+   "scenario": "conveyor-pick",
+   "run": 19,
+   "seed": 310663269,
+   "wall_s": 0.07
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.0847277918271747,
+    "payload_kg": 0.8019988477484865,
+    "gain_scale": 1.0560449908654728,
+    "damping_scale": 0.9358557776897498
+   },
+   "metrics": {
+    "cycle_time_s": 5.66,
+    "max_tracking_error_rad": 0.0084,
+    "max_final_error_mm": 1.24
+   },
+   "suite": "cell-reach",
+   "scenario": "fast-cycle",
+   "run": 0,
+   "seed": 1106691669,
+   "wall_s": 0.13
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.2690137767727885,
+    "payload_kg": 0.012053952062882123,
+    "gain_scale": 0.9746008292997921,
+    "damping_scale": 1.4072324095312265
+   },
+   "metrics": {
+    "cycle_time_s": 6.09,
+    "max_tracking_error_rad": 0.00689,
+    "max_final_error_mm": 1.12
+   },
+   "suite": "cell-reach",
+   "scenario": "fast-cycle",
+   "run": 1,
+   "seed": 1106699588,
+   "wall_s": 0.09
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.1592752396372141,
+    "payload_kg": 0.14765857157576107,
+    "gain_scale": 1.0970031688209594,
+    "damping_scale": 1.013485451109666
+   },
+   "metrics": {
+    "cycle_time_s": 5.46,
+    "max_tracking_error_rad": 0.00482,
+    "max_final_error_mm": 1.0
+   },
+   "suite": "cell-reach",
+   "scenario": "fast-cycle",
+   "run": 2,
+   "seed": 1106707507,
+   "wall_s": 0.08
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.1699107135828395,
+    "payload_kg": 0.17327050733751853,
+    "gain_scale": 1.0531073941626432,
+    "damping_scale": 1.0014870322020695
+   },
+   "metrics": {
+    "cycle_time_s": 5.64,
+    "max_tracking_error_rad": 0.00533,
+    "max_final_error_mm": 1.04
+   },
+   "suite": "cell-reach",
+   "scenario": "fast-cycle",
+   "run": 3,
+   "seed": 1106715426,
+   "wall_s": 0.08
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.0837287751517959,
+    "payload_kg": 0.46259056685168903,
+    "gain_scale": 1.1388627059952112,
+    "damping_scale": 0.7144381214351859
+   },
+   "metrics": {
+    "cycle_time_s": 5.5,
+    "max_tracking_error_rad": 0.00592,
+    "max_final_error_mm": 1.4
+   },
+   "suite": "cell-reach",
+   "scenario": "fast-cycle",
+   "run": 4,
+   "seed": 1106723345,
+   "wall_s": 0.08
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.255702723838651,
+    "payload_kg": 0.23512845967464768,
+    "gain_scale": 0.8289831795248587,
+    "damping_scale": 1.2706186502777257
+   },
+   "metrics": {
+    "cycle_time_s": 5.65,
+    "max_tracking_error_rad": 0.00801,
+    "max_final_error_mm": 1.29
+   },
+   "suite": "cell-reach",
+   "scenario": "fast-cycle",
+   "run": 5,
+   "seed": 1106731264,
+   "wall_s": 0.08
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.1510131892871107,
+    "payload_kg": 1.1267289380884888,
+    "gain_scale": 1.0052684769869855,
+    "damping_scale": 0.7080980531917074
+   },
+   "metrics": {
+    "cycle_time_s": 5.65,
+    "max_tracking_error_rad": 0.01301,
+    "max_final_error_mm": 1.77
+   },
+   "suite": "cell-reach",
+   "scenario": "fast-cycle",
+   "run": 6,
+   "seed": 1106739183,
+   "wall_s": 0.13
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.802413262170617,
+    "payload_kg": 1.2133211867982252,
+    "gain_scale": 1.0104136524537601,
+    "damping_scale": 1.2865207184050174
+   },
+   "metrics": {
+    "cycle_time_s": 5.63,
+    "max_tracking_error_rad": 0.01095,
+    "max_final_error_mm": 1.24
+   },
+   "suite": "cell-reach",
+   "scenario": "fast-cycle",
+   "run": 7,
+   "seed": 1106747102,
+   "wall_s": 0.08
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.070154288001044,
+    "payload_kg": 0.4398501655826058,
+    "gain_scale": 0.9194109796967068,
+    "damping_scale": 1.4181344943326875
+   },
+   "metrics": {
+    "cycle_time_s": 5.67,
+    "max_tracking_error_rad": 0.00733,
+    "max_final_error_mm": 1.47
+   },
+   "suite": "cell-reach",
+   "scenario": "fast-cycle",
+   "run": 8,
+   "seed": 1106755021,
+   "wall_s": 0.08
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.181427070790072,
+    "payload_kg": 0.40099815383198234,
+    "gain_scale": 1.07317930589494,
+    "damping_scale": 1.0368891794214998
+   },
+   "metrics": {
+    "cycle_time_s": 5.62,
+    "max_tracking_error_rad": 0.00596,
+    "max_final_error_mm": 0.96
+   },
+   "suite": "cell-reach",
+   "scenario": "fast-cycle",
+   "run": 9,
+   "seed": 1106762940,
+   "wall_s": 0.08
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.9348662527396754,
+    "payload_kg": 0.9720398303761415,
+    "gain_scale": 1.038043549397229,
+    "damping_scale": 0.806071175507337
+   },
+   "metrics": {
+    "cycle_time_s": 5.61,
+    "max_tracking_error_rad": 0.0104,
+    "max_final_error_mm": 1.43
+   },
+   "suite": "cell-reach",
+   "scenario": "fast-cycle",
+   "run": 10,
+   "seed": 1106770859,
+   "wall_s": 0.08
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.9033570546899289,
+    "payload_kg": 1.3029788263914521,
+    "gain_scale": 1.1939402561937964,
+    "damping_scale": 0.9490998011251053
+   },
+   "metrics": {
+    "cycle_time_s": 5.5,
+    "max_tracking_error_rad": 0.01041,
+    "max_final_error_mm": 1.07
+   },
+   "suite": "cell-reach",
+   "scenario": "fast-cycle",
+   "run": 11,
+   "seed": 1106778778,
+   "wall_s": 0.08
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.9821705224321249,
+    "payload_kg": 0.29096268731285074,
+    "gain_scale": 1.0607363892172237,
+    "damping_scale": 1.1437159394149612
+   },
+   "metrics": {
+    "cycle_time_s": 5.53,
+    "max_tracking_error_rad": 0.00543,
+    "max_final_error_mm": 1.34
+   },
+   "suite": "cell-reach",
+   "scenario": "fast-cycle",
+   "run": 12,
+   "seed": 1106786697,
+   "wall_s": 0.08
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.227606880689478,
+    "payload_kg": 0.7726471581481427,
+    "gain_scale": 0.8163249068257269,
+    "damping_scale": 1.0974613621244433
+   },
+   "metrics": {
+    "cycle_time_s": 5.67,
+    "max_tracking_error_rad": 0.01214,
+    "max_final_error_mm": 1.97
+   },
+   "suite": "cell-reach",
+   "scenario": "fast-cycle",
+   "run": 13,
+   "seed": 1106794616,
+   "wall_s": 0.13
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.200904087473075,
+    "payload_kg": 1.1995309109795653,
+    "gain_scale": 1.1899286419712345,
+    "damping_scale": 1.4289835415074992
+   },
+   "metrics": {
+    "cycle_time_s": 5.61,
+    "max_tracking_error_rad": 0.01143,
+    "max_final_error_mm": 2.06
+   },
+   "suite": "cell-reach",
+   "scenario": "fast-cycle",
+   "run": 14,
+   "seed": 1106802535,
+   "wall_s": 0.08
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.8505806918735455,
+    "payload_kg": 1.0776729501036746,
+    "gain_scale": 0.9879313431868636,
+    "damping_scale": 0.7419016796801883
+   },
+   "metrics": {
+    "cycle_time_s": 5.62,
+    "max_tracking_error_rad": 0.01103,
+    "max_final_error_mm": 1.58
+   },
+   "suite": "cell-reach",
+   "scenario": "fast-cycle",
+   "run": 15,
+   "seed": 1106810454,
+   "wall_s": 0.08
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.9169334342738503,
+    "payload_kg": 1.0185824511866646,
+    "gain_scale": 0.9557552828537342,
+    "damping_scale": 0.8469156750104321
+   },
+   "metrics": {
+    "cycle_time_s": 5.65,
+    "max_tracking_error_rad": 0.01077,
+    "max_final_error_mm": 1.74
+   },
+   "suite": "cell-reach",
+   "scenario": "fast-cycle",
+   "run": 16,
+   "seed": 1106818373,
+   "wall_s": 0.08
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.802518081671311,
+    "payload_kg": 0.48933521977593425,
+    "gain_scale": 0.8684446759539732,
+    "damping_scale": 0.8486025821050607
+   },
+   "metrics": {
+    "cycle_time_s": 5.63,
+    "max_tracking_error_rad": 0.00666,
+    "max_final_error_mm": 1.18
+   },
+   "suite": "cell-reach",
+   "scenario": "fast-cycle",
+   "run": 17,
+   "seed": 1106826292,
+   "wall_s": 0.08
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 0.8107537351780895,
+    "payload_kg": 0.5701118035323256,
+    "gain_scale": 0.9418075731862536,
+    "damping_scale": 1.2248891720073214
+   },
+   "metrics": {
+    "cycle_time_s": 5.55,
+    "max_tracking_error_rad": 0.00653,
+    "max_final_error_mm": 0.99
+   },
+   "suite": "cell-reach",
+   "scenario": "fast-cycle",
+   "run": 18,
+   "seed": 1106834211,
+   "wall_s": 0.13
+  },
+  {
+   "outcome": "pass",
+   "reason": "",
+   "params": {
+    "link_mass_scale": 1.2465034557768873,
+    "payload_kg": 0.657549025651365,
+    "gain_scale": 1.1023848669533682,
+    "damping_scale": 0.8085335338982058
+   },
+   "metrics": {
+    "cycle_time_s": 5.61,
+    "max_tracking_error_rad": 0.0079,
+    "max_final_error_mm": 1.09
+   },
+   "suite": "cell-reach",
+   "scenario": "fast-cycle",
+   "run": 19,
+   "seed": 1106842130,
+   "wall_s": 0.08
+  }
+ ]
+}

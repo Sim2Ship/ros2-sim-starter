@@ -19,6 +19,7 @@ jobs:
           grep -q "Join the waitlist" page.html
           for url in \
             "https://sim2ship.github.io/ros2-sim-starter/demo.gif" \
+            "https://sim2ship.github.io/ros2-sim-starter/sample-report/report.html" \
             "https://github.com/Sim2Ship/ros2-sim-starter" \
             "https://github.com/Sim2Ship/ros2-sim-starter/issues/new?template=pro-waitlist.yml"; do
             c=$(curl -s -o /dev/null -L -w '%{http_code}' "$url"); echo "$c $url"; test "$c" = 200
