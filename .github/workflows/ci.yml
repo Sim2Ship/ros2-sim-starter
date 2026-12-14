@@ -1,0 +1,25 @@
+name: sim-tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  simulation-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image
+        run: docker build -t ros2-sim-starter .
+      - name: Unit, lint and simulation tests
+        run: |
+          docker run --rm -v "$PWD/test-results:/ws/build/sim_starter/results" ros2-sim-starter bash -c \
+            "cd /ws && colcon test --return-code-on-test-failure; rc=\$?; \
+             colcon test-result --verbose; cp build/sim_starter/pytest.xml build/sim_starter/results/ 2>/dev/null; exit \$rc"
+      - name: Upload test report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-results
+          path: test-results/
