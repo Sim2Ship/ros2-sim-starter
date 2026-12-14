@@ -43,7 +43,8 @@ def choose_heading(
     ``previous`` is last cycle's choice (robot frame). Penalising changes to
     it stops the classic dither of flipping left/right around an obstacle.
     """
-    finite = np.where(np.isfinite(ranges), ranges, np.inf)
+    # No return means open space: use a large finite range so inf * 0 cannot make NaN.
+    finite = np.where(np.isfinite(ranges), ranges, 1e6)
     need = min(clearance, goal_distance)
     best, best_cost = None, math.inf
     for heading in angles:
