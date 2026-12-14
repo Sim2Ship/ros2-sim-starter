@@ -65,7 +65,7 @@ It installs from PyPI in seconds, runs headless on any CPU, is deterministic for
 
 ## Pro version (coming soon)
 
-The full kit adds a manipulator arm with joint trajectory control, multi-robot scenes, Nav2 integration, scenario-based regression suites with reports, domain randomization, Gazebo support, and a team license. Watch this repo to hear when it launches.
+The full kit adds a manipulator arm with joint trajectory control, multi-robot scenes, Nav2 integration, scenario-based regression suites with reports, domain randomization, Gazebo support, and a team license. [Join the Pro waitlist](https://github.com/Sim2Ship/ros2-sim-starter/issues/new?template=pro-waitlist.yml) for early-bird pricing, or visit [sim2ship.github.io/ros2-sim-starter](https://sim2ship.github.io/ros2-sim-starter/).
 
 Built by **Sim2Ship**: simulate it, test it, ship it.
 

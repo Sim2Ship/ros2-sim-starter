@@ -1,0 +1,48 @@
+name: Join the Pro waitlist
+description: Get early-bird pricing and help decide what ships first in Sim2Ship Pro.
+title: "Pro waitlist: "
+labels: ["waitlist"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your interest in **Sim2Ship Pro**! You'll be notified on this issue when Pro launches.
+        Note: GitHub issues are public. Please don't share confidential details about your company or project.
+  - type: dropdown
+    id: role
+    attributes:
+      label: What best describes you?
+      options:
+        - Robotics engineer at a company
+        - Startup founder or tech lead
+        - Researcher or student
+        - Hobbyist
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: features
+    attributes:
+      label: Which Pro features matter most to you?
+      options:
+        - label: Manipulator arm and trajectory control
+        - label: Warehouse / factory / multi-robot worlds
+        - label: Nav2 integration
+        - label: Scenario regression suites and reports
+        - label: Domain randomization
+        - label: Gazebo support
+        - label: Isaac Sim support
+  - type: dropdown
+    id: team
+    attributes:
+      label: How many people on your team would use it?
+      options:
+        - Just me
+        - 2-5
+        - 6-20
+        - More than 20
+  - type: textarea
+    id: usecase
+    attributes:
+      label: What are you building? (optional)
+      description: A sentence is plenty. It helps us prioritize the right robots and scenarios.
